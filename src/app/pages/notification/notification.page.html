@@ -1,0 +1,141 @@
+<!-- <ion-content class="ioncontent1">
+  <div class="headeBackground">
+    <div class="mineBackground">
+
+      <div style="padding: 30px 20px; display: flex">
+        <ion-grid class="pad_0">
+          <ion-row>
+            <ion-col size="2" class="pad_0">
+              <ion-icon class="back_icon" name="chevron-back-outline" (click)="goBack()"></ion-icon>
+            </ion-col>
+            <ion-col size="8" class="pad_0 center">
+              <p class="news_text sfProDisplay">News</p>
+            </ion-col>
+            <ion-col size="2" class="pad_0">
+            </ion-col>
+          </ion-row>
+        </ion-grid>
+      </div>
+    </div>
+
+    <ion-content class="ioncontent">
+      <div class="background">
+        <div style="padding:20px 10px;">
+          <div class="card">
+            <ion-grid class="pad_0">
+              <ion-row>
+                <ion-col size="8" class="pad_0">
+                  <p class="polls_text sfProDisplay">Polls</p>
+                  <p class="service_text MicrosoftSansSerif">Should we add a new service ?</p>
+                  <p class="please_text MicrosoftSansSerif">Please vote for yes & no.</p>
+                  <ion-button class="login_btn sfProDisplay" (click)="vote()">Vote now</ion-button>
+                </ion-col>
+                <ion-col size="4" class="pad_0 center">
+                  <img class="image" src="../../../assets/images/image.png" />
+                </ion-col>
+              </ion-row>
+            </ion-grid>
+          </div>
+
+          <p class="latestNews_text sfProDisplay">Latest News</p>
+          <div *ngFor="let item of Services">
+            <div class="card-1 center">
+              <div class="imgcov"><img class="image2" src={{item.image}} /></div>
+              <p class="newService_text sfProDisplay">{{item.heading}}</p>
+              <p class="newService_text-1 MicrosoftSansSerif">{{item.description}}</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </ion-content>
+  </div>
+</ion-content> -->
+
+<!------------------------------------------->
+
+
+
+<ion-content class="ioncontent1">
+  <div class="headeBackground">
+    <div class="mineBackground toppadding">
+
+      <ion-grid class="pad_0">
+        <ion-row class="center">
+          <ion-col class="pad_0" size="12" sizeLg="6">
+            <div style="padding:0px 20px; display: flex">
+              <ion-grid class="pad_0">
+                <ion-row>
+                  <ion-col size="2" class="pad_0">
+                    <ion-icon class="back_icon" name="chevron-back-outline" (click)="goBack()"></ion-icon>
+                  </ion-col>
+                  <ion-col size="8" class="pad_0 center">
+                    <p class="news_text sfProDisplay">News</p>
+                  </ion-col>
+                  <ion-col size="2" class="pad_0">
+                  </ion-col>
+                </ion-row>
+              </ion-grid>
+            </div>
+
+          </ion-col>
+        </ion-row>
+      </ion-grid>
+    </div>
+
+    <ion-alert [isOpen]=isAccess class="custom-alert"
+    header="You need to log in to this page access."
+    (didDismiss)="isAccess=false" [buttons]="alertButtonss" mode="ios"></ion-alert>
+    
+    <ion-content class="ioncontent">
+      <ion-refresher slot="fixed" (ionRefresh)="handleRefresh($event)">
+        <ion-refresher-content></ion-refresher-content>
+      </ion-refresher>
+      <div class="background">
+        <div style="padding: 20px 10px">
+          <ion-grid class="pad_0">
+            <ion-row class="center">
+              <ion-col class="pad_0" size="12" sizeLg="6">
+                <div>
+                  <div class="card-1 center">
+                    <ion-grid class="pad_0">
+                      <ion-row>
+                        <ion-col size="8" class="pad_0">
+                          <p class="polls_text sfProDisplay">Polls</p>
+                          <p class="service_text MicrosoftSansSerif">Should we add a new service ?</p>
+                          <p class="please_text MicrosoftSansSerif">Please vote for yes & no.</p>
+                          <ion-button class="login_btn sfProDisplay" (click)="vote()">Vote now</ion-button>
+                        </ion-col>
+                        <ion-col size="4" class="pad_0 center">
+                          <img class="image" src="../../../assets/images/image.png" />
+                        </ion-col>
+                      </ion-row>
+                    </ion-grid>
+                  </div>
+
+                  <p class="latestNews_text sfProDisplay">Latest News</p>
+                  <div style="padding: 20px 0px;">
+                    <ion-searchbar class="sfProDisplay" (ionInput)="searchNews($event)"></ion-searchbar>
+                  </div>
+                  <div *ngFor="let item of Services.slice(0,25)">
+                    <div class="card-2 center">
+                      <div class="imgcov" *ngIf="item.image">
+                        <img class="image2" src={{item.image}} />
+                      </div>
+                      <p class="newService_text sfProDisplay">{{item.heading}}</p>
+                      <p class="newService_text-1 MicrosoftSansSerif">{{item.description}}</p>
+                      <p *ngIf="item.newsLink" class="newsLink_text MicrosoftSansSerif"
+                        (click)="openCapacitorSite(item?.newsLink)">
+                        {{item.newsLink}}</p>
+                    </div>
+                  </div>
+
+                </div>
+              </ion-col>
+            </ion-row>
+          </ion-grid>
+        </div>
+      </div>
+    </ion-content>
+  </div>
+</ion-content>

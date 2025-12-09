@@ -1,0 +1,410 @@
+// .howItWorks_text {
+//     font-weight: 400;
+//     font-size: 22px;
+//     color: white;
+//     margin: 0px;
+// }
+
+// .loremIpsum_text {
+//     font-weight: 400;
+//     font-size: 16px;
+//     color: #047E91;
+//     margin: 10px 0px;
+// }
+
+// .notification_icon {
+//     height: 25px;
+//     width: 19px;
+//     margin-right: 10px;
+// }
+
+// .download_icon {
+//     height: 18px;
+//     width: 18px;
+// }
+
+// .back_icon {
+//     color: white;
+//     font-size: 30px;
+// }
+
+// .profile_img {
+//     height: 102px;
+//     width: 102px;
+// }
+
+// .news_text {
+//     text-align: center;
+//     font-size: 24px;
+//     font-weight: 700;
+//     color: white;
+//     margin: 15px 0px;
+//     align-items: center;
+//     display: flex;
+//     justify-content: center;
+// }
+
+// .card {
+//     background: #FFFFFF58;
+//     width: 100%;
+//     border-radius: 14px;
+//     padding: 15px;
+//     margin-bottom: 20px;
+// }
+
+// .card-1 {
+//     background: #FFFFFF58;
+//     width: 100%;
+//     border-radius: 14px;
+//     padding: 15px;
+//     margin-bottom: 20px;
+//     display: flex;
+//     flex-direction: column;
+// }
+
+// .polls_text {
+//     color: #047E91;
+//     font-size: 24px;
+//     font-weight: 700;
+//     margin: 0px;
+// }
+
+// .service_text {
+//     font-size: 18px;
+//     font-weight: 400;
+//     color: #047E91;
+//     margin: 5px 0px 5px 0px;
+// }
+
+// .please_text {
+//     font-size: 16px;
+//     font-weight: 400;
+//     color: #047E91;
+//     margin: 0px;
+// }
+
+// .login_btn {
+//     --background: white;
+//     width: 131px;
+//     height: 42px;
+//     --border-radius: 9px;
+//     color: #047E91;
+//     font-size: 16px;
+//     font-weight: 400;
+//     text-align: center;
+//     margin-top: 10px;
+//     text-transform: capitalize;
+//     --box-shadow: none;
+// }
+
+// .image {
+//     height: 100px;
+//     width: 100px;
+// }
+
+// .latestNews_text {
+//     color: white;
+//     font-size: 21px;
+//     font-weight: 700;
+//     margin: 0px;
+// }
+
+// .newService_text {
+//     color: #047E91;
+//     font-size: 24px;
+//     font-weight: 700;
+//     margin: 10px 0px;
+//     text-align: center;
+// }
+
+// .newService_text-1 {
+//     font-size: 18px;
+//     font-weight: 400;
+//     color: #047E91;
+//     margin: 0px;
+//     text-align: center;
+// }
+
+// .mineBackground {
+//     background: url('../../../assets/images/background-1.jpg') no-repeat;
+//     width: 100%;
+//     background-size: cover;
+//     background-position: center;
+//     position: relative;
+
+// }
+
+// .diverX_text {
+//     font-size: 24px;
+//     font-weight: 400;
+//     color: white;
+//     margin: 30px 0px;
+// }
+
+// .headeBackground {
+//     background: url('../../../assets/images/background-2.png') no-repeat;
+//     width: 100%;
+//     background-size: 105% 105%;
+//     background-position: center;
+//     border-radius: 20px 20px 0px 0px;
+//     height: 100%;
+// }
+
+// .user {
+//     height: 49px;
+//     width: 49px;
+//     margin: 30px 0px;
+// }
+
+// .mineProfileDiv {
+//     display: flex;
+//     justify-content: space-between;
+//     align-items: flex-start;
+//     padding: 0px 20px;
+// }
+
+// .sc-ion-searchbar-md-h {
+//     --background: white;
+//     --border-radius: 6px;
+//     // --box-shadow: 0 2px 2px 0 rgba(0, 0, 0, 0.14), 0 3px 1px -2px rgba(0, 0, 0, 0.2), 0 1px 5px 0 rgba(0, 0, 0, 0.12);
+//     // --cancel-button-color: var(--ion-color-step-900, #1a1a1a);
+//     // --clear-button-color: initial;
+//     // --color: var(--ion-color-step-850, #262626);
+//     // --icon-color: var(--ion-color-step-600, #666666);
+//     -webkit-padding-start: 0px;
+//     padding-inline-start: 0px;
+//     -webkit-padding-end: 0px;
+//     padding-inline-end: 0px;
+//     padding-top: 0px;
+//     padding-bottom: 0px;
+//     background: none;
+// }
+
+// .searchbarDiv {
+//     padding: 0px 20px;
+//     position: absolute;
+//     top: 200px;
+//     width: 100%;
+// }
+
+// .welcome_text {
+//     color: #047E91;
+//     text-align: center;
+//     font-size: 18px;
+//     font-weight: 400;
+//     margin: 0px;
+// }
+
+// .background {
+//     background: url('../../../assets/images/background.png') no-repeat;
+//     width: 100%;
+//     background-size: 105% 105%;
+//     background-position: center;
+//     height: 100%;
+// }
+
+// .ioncontent {
+//     // overflow: hidden;
+
+//     &::part(background) {
+//         background: transparent !important;
+//     }
+// }
+
+// .ioncontent1 {
+//     // overflow: hidden;
+
+//     &::part(scroll) {
+//         overflow: hidden;
+//     }
+// }
+
+// .edit_btn {
+//     position: absolute;
+//     bottom: -5px;
+//     right: 10px;
+//     height: 44px;
+//     width: 44px;
+// }
+
+// .mineDays_btn {
+//     --background: #ffffff90;
+//     height: 42px;
+//     width: 100%;
+//     color: #047E91;
+//     font-weight: 400;
+//     font-size: 20px;
+//     text-align: center;
+//     --box-shadow: none;
+//     --border-radius: 9px;
+// }
+
+// .days_text {
+//     font-size: 16px;
+//     font-weight: 400;
+//     text-align: center;
+//     color: #047E91;
+//     margin: 5px 0px 0px 0px;
+// }
+
+// .uesr_img {
+//     height: 53px;
+//     width: 53px;
+// }
+
+// .paymentBackground {
+//     background: #ffffff58;
+//     --border-radius: 9px;
+//     width: 100%;
+//     height: 46px;
+//     border-radius: 9px;
+//     margin-top: 10px;
+//     display: flex;
+//     justify-content: flex-start;
+//     align-items: center;
+//     padding-left: 10px;
+//     padding-right: 10px;
+// }
+
+// .mainpaymentDiv {
+//     width: 100%;
+//     display: flex;
+//     justify-content: space-between;
+//     align-items: center;
+// }
+
+// .payment_img {
+//     width: 22.4px;
+//     height: 16.8px;
+// }
+
+// .payment_text {
+//     font-weight: 400;
+//     font-size: 16px;
+//     color: #047E91;
+//     margin: 0px 0px 0px 10px;
+// }
+
+// .next_icon {
+//     height: 15px;
+//     width: 9px;
+// }
+
+// .payment_img1 {
+//     width: 18.18px;
+//     height: 21px;
+// }
+
+// .payment_img2 {
+//     width: 14px;
+//     height: 17.89px;
+// }
+
+// .payment_img3 {
+//     width: 22px;
+//     height: 20px;
+// }
+
+// .delete_btn {
+//     width: 100%;
+//     height: 58px;
+//     --background: linear-gradient(180deg, #037D90 0%, #2DA2B0 100%);
+//     --border-radius: 15px;
+//     --box-shadow: none;
+//     font-weight: 400;
+//     font-size: 20px;
+//     text-align: center;
+//     color: white;
+//     text-transform: capitalize;
+// }
+
+// .delete_icon {
+//     width: 21px;
+//     height: 24px;
+//     position: absolute;
+//     top: 20px;
+//     left: 45px;
+// }
+
+// .mainIconDiv {
+//     display: flex;
+//     justify-content: flex-end;
+//     align-items: flex-start;
+// }
+
+// ---------------------------------------//
+
+.ioncontent1 {
+    // overflow: hidden;
+
+    &::part(scroll) {
+        overflow: hidden;
+    }
+}
+
+.headeBackground {
+    background: url('../../../assets/images/background-2.png') no-repeat;
+    width: 100%;
+    background-size: 105% 105%;
+    background-position: center;
+    border-radius: 20px 20px 0px 0px;
+    height: 100%;
+}
+
+.mineBackground {
+    background: url('../../../assets/images/background-1.jpg') no-repeat;
+    width: 100%;
+    background-size: cover;
+    height: 100px;
+    background-position: center;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    // flex-direction: column;
+    flex-direction: row;
+    align-items: center;
+}
+
+.back_icon {
+    color: white;
+    font-size: 30px;
+}
+
+.howItWorks_text {
+    font-weight: 400;
+    font-size: 22px;
+    color: white;
+    margin: 0px;
+}
+
+.ioncontent {
+    // overflow: hidden;
+
+    &::part(background) {
+        background: transparent !important;
+    }
+}
+
+.background {
+    background: url('../../../assets/images/background.png') no-repeat;
+    width: 100%;
+    background-size: 105% 105%;
+    background-position: center;
+    min-height: 100%;
+    padding-bottom: 90px;
+}
+
+.card {
+    background: #FFFFFF58;
+    width: 100%;
+    border-radius: 14px;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.loremIpsum_text {
+    font-weight: 400;
+    font-size: 16px;
+    color: #047E91;
+    margin: 10px 0px;
+}

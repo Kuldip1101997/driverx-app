@@ -1,0 +1,383 @@
+/*
+ * App Global CSS
+ * ----------------------------------------------------------------------------
+ * Put style rules here that you want to apply globally. These styles are for
+ * the entire app and not just one component. Additionally, this file can be
+ * used as an entry point to import other CSS/Sass files to be included in the
+ * output CSS.
+ * For more information on global stylesheets, visit the documentation:
+ * https://ionicframework.com/docs/layout/global-stylesheets
+ */
+
+/* Core CSS required for Ionic components to work properly */
+@import "@ionic/angular/css/core.css";
+
+/* Basic CSS for apps built with Ionic */
+@import "@ionic/angular/css/normalize.css";
+@import "@ionic/angular/css/structure.css";
+@import "@ionic/angular/css/typography.css";
+@import "@ionic/angular/css/display.css";
+
+/* Optional CSS utils that can be commented out */
+@import "@ionic/angular/css/padding.css";
+@import "@ionic/angular/css/float-elements.css";
+@import "@ionic/angular/css/text-alignment.css";
+@import "@ionic/angular/css/text-transformation.css";
+@import "@ionic/angular/css/flex-utils.css";
+
+@font-face {
+    font-family: 'sonsieOne';
+    src: url('./assets/font/Sonsie_One/SonsieOne-Regular.ttf');
+}
+
+.sonsieOne {
+    font-family: 'sonsieOne' !important;
+}
+
+@font-face {
+    font-family: 'sfProDisplay';
+    src: url('./assets/font/sf-pro-display-font/SF-Pro-Display-Regular.ttf');
+}
+
+.sfProDisplay {
+    font-family: 'sfProDisplay' !important;
+}
+
+@font-face {
+    font-family: 'eudoxusSans';
+    src: url('./assets/font/Eudoxus-Sans-font/EudoxusSans-Regular.ttf');
+}
+
+.eudoxusSans {
+    font-family: 'eudoxusSans' !important;
+}
+
+@font-face {
+    font-family: 'MicrosoftSansSerif';
+    src: url('./assets/font/microsoft-sans-serif-cufonfonts/micross.ttf');
+}
+
+.MicrosoftSansSerif {
+    font-family: 'MicrosoftSansSerif' !important;
+}
+
+@font-face {
+    font-family: 'solway';
+    src: url('./assets/font/solway/Solway-Regular.ttf');
+}
+
+.solway {
+    font-family: 'solway' !important;
+}
+
+.center {
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+.right {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.end {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+.left {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.start {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.h_100 {
+    height: 100% !important;
+}
+
+.w_100 {
+    width: 100% !important;
+}
+
+.pad_0 {
+    padding: 0px !important;
+}
+
+.mar_0 {
+    margin: 0px !important;
+}
+
+.d_flex {
+    display: flex !important;
+}
+
+.absolute {
+    position: absolute;
+}
+
+.flex_col {
+    flex-direction: column;
+}
+
+.f_300 {
+    font-weight: 300;
+}
+
+.f_400 {
+    font-weight: 400;
+}
+
+.f_500 {
+    font-weight: 500;
+}
+
+.f_600 {
+    font-weight: 600;
+}
+
+.f_700 {
+    font-weight: 700;
+}
+
+.f_800 {
+    font-weight: 800;
+}
+
+.f_900 {
+    font-weight: 900;
+}
+
+.f_bold {
+    font-weight: bold;
+}
+
+.fs_10 {
+    font-size: 10px !important;
+}
+
+.fs_12 {
+    font-size: 12px !important;
+}
+
+.fs_14 {
+    font-size: 14px !important;
+}
+
+.fs_16 {
+    font-size: 16px !important;
+}
+
+.fs_18 {
+    font-size: 18px !important;
+}
+
+.fs_20 {
+    font-size: 20px !important;
+}
+
+.validField {
+    font-size: 16px;
+    color: red;
+    margin: 0%;
+    margin-top: 5px !important;
+}
+
+.has-focus.input-fill-outline.ion-valid.sc-ion-input-md-h,
+.input-fill-outline.ion-touched.ion-invalid.sc-ion-input-md-h {
+    --border-color: #017A8E !important;
+}
+
+.ion-touched.ion-invalid.sc-ion-input-md-h {
+    --highlight-color: #017A8E !important;
+}
+
+.ion-valid.sc-ion-input-md-h {
+    --highlight-color: #017A8E !important;
+}
+
+.sc-ion-input-md-h {
+    --placeholder-color: initial;
+    --placeholder-font-style: initial;
+    --placeholder-font-weight: initial;
+    --placeholder-opacity: 0.6;
+    --padding-top: 0px;
+    --padding-end: 0px;
+    --padding-bottom: 0px;
+    --padding-start: 0px;
+    --background: transparent;
+    --color: initial;
+    --border-style: solid;
+    --highlight-color-focused: #017A8E !important;
+    // --highlight-color-valid: var(--ion-color-success, #2dd36f);
+    // --highlight-color-invalid: var(--ion-color-danger, #eb445a);
+    --highlight-color: var(--highlight-color-focused);
+    display: block;
+    position: relative;
+    width: 100%;
+    padding: 0 !important;
+    color: var(--color);
+    font-family: var(--ion-font-family, inherit);
+    z-index: 2;
+}
+
+.ngx-dropdown-container[_ngcontent-ng-c3547108007] .ngx-dropdown-button[_ngcontent-ng-c3547108007] {
+    width: 100%;
+    min-height: 30px;
+    padding: 5px 10px;
+    background-color: transparent !important;
+}
+
+.ngx-dropdown-container[_ngcontent-ng-c3547108007] .ngx-dropdown-button[_ngcontent-ng-c3547108007] {
+    display: inline-block;
+    margin-bottom: 0;
+    font-weight: 400;
+    line-height: 1.428571;
+    vertical-align: middle;
+    touch-action: manipulation;
+    cursor: pointer;
+    -webkit-user-select: none;
+    user-select: none;
+    border: 1px solid transparent !important;
+    border-radius: 4px;
+    color: #797979 !important;
+    background-color: transparent !important;
+    white-space: nowrap;
+    overflow-x: hidden;
+    text-overflow: ellipsis;
+    text-align: left;
+    font-size: 16px !important;
+}
+
+.ngx-dropdown-container[_ngcontent-ng-c3547108007] .ngx-dropdown-list-container[_ngcontent-ng-c3547108007] .search-container[_ngcontent-ng-c3547108007] input[_ngcontent-ng-c3547108007] {
+    background-color: linear-gradient(180deg, #017A8E 0%, #0D9AB1 100%) !important;
+    border: none;
+    border-bottom: 1px solid #9e9e9e;
+    border-radius: 0;
+    outline: none;
+    height: 2rem;
+    width: 100%;
+    font-size: 13px;
+    margin: 0;
+    padding: 0;
+    box-shadow: none;
+    box-sizing: content-box;
+    transition: all .3s;
+    color: #fff !important;
+
+
+}
+
+.ngx-dropdown-container[_ngcontent-ng-c3547108007] .ngx-dropdown-list-container[_ngcontent-ng-c3547108007] .available-items[_ngcontent-ng-c3547108007] .available-item[_ngcontent-ng-c3547108007],
+.ngx-dropdown-container[_ngcontent-ng-c3547108007] .ngx-dropdown-list-container[_ngcontent-ng-c3547108007] .available-items[_ngcontent-ng-c3547108007] .selected-item[_ngcontent-ng-c3547108007],
+.ngx-dropdown-container[_ngcontent-ng-c3547108007] .ngx-dropdown-list-container[_ngcontent-ng-c3547108007] .selected-items[_ngcontent-ng-c3547108007] .available-item[_ngcontent-ng-c3547108007],
+.ngx-dropdown-container[_ngcontent-ng-c3547108007] .ngx-dropdown-list-container[_ngcontent-ng-c3547108007] .selected-items[_ngcontent-ng-c3547108007] .selected-item[_ngcontent-ng-c3547108007] {
+    font-size: 14px !important;
+    cursor: pointer;
+    display: block;
+    padding: 3px 20px;
+    clear: both;
+    font-weight: 400;
+    line-height: 1.42857143;
+    color: #fff !important;
+    white-space: normal;
+    border-bottom: 1px solid lightgray !important;
+
+}
+
+
+.ngx-dropdown-container[_ngcontent-ng-c3547108007] .ngx-dropdown-list-container[_ngcontent-ng-c3547108007] {
+    box-sizing: border-box;
+    border: 1px solid rgba(0, 0, 0, .15);
+    border-radius: 10px !important;
+    padding-left: 10px;
+    padding-right: 10px;
+    z-index: 999999999;
+    width: 100%;
+    background-clip: padding-box;
+    background: linear-gradient(180deg, #017A8E 0%, #0D9AB1 100%) !important;
+    position: absolute;
+    box-shadow: 5px 5px 5px #00000036;
+    overflow-y: auto;
+}
+
+.ngx-dropdown-container[_ngcontent-ng-c3547108007] .ngx-disabled[_ngcontent-ng-c3547108007] {
+    pointer-events: none;
+    background-color: transparent !important;
+    opacity: 1;
+    cursor: no-drop;
+}
+
+
+.ion-page {
+    .ios ion-header {
+        ion-toolbar {
+            ion-grid {
+                padding-top: 0px !important;
+            }
+
+            padding-top:var(--ion-safe-area-top) !important;
+        }
+    }
+}
+
+.ios .toppadding {
+    padding-top: 25px !important;
+}
+
+
+ion-searchbar {
+    background: white !important;
+    border-radius: 10px !important;
+}
+
+.searchbar-input.sc-ion-searchbar-ios {
+    background: white !important;
+}
+
+.sc-ion-searchbar-ios-h {
+    -webkit-padding-start: 5px;
+    padding-inline-start: 5px;
+    -webkit-padding-end: 5px;
+    padding-inline-end: 5px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    min-height: 55px;
+}
+
+
+ion-modal {
+    --height: 350px;
+    --border-radius: 16px;
+    --box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  }
+  
+  ion-modal::part(backdrop) {
+    background: rgba(209, 213, 219);
+    opacity: 1;
+  }
+  
+  ion-modal ion-toolbar {
+    --background: rgb(14 116 144);
+    --color: white;
+  }
+
+
+  @media screen and (max-width:991px) {
+
+    ion-modal {
+        --height: 380px;
+        --border-radius: 16px;
+        --box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+      }
+  
+  }
+

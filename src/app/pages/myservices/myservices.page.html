@@ -1,0 +1,290 @@
+<!-- <ion-content class="ioncontent1">
+  <div class="headeBackground">
+    <div class="mineBackground">
+      <div style="padding: 30px 20px 0px 20px; display: flex">
+        <ion-grid class="pad_0">
+          <ion-row>
+            <ion-col size="4" class="pad_0">
+              <ion-icon class="back_icon" (click)="goBack()" name="chevron-back-outline"></ion-icon>
+            </ion-col>
+            <ion-col size="4" class="pad_0">
+              <div style="position: relative">
+                <img class="profile_img" [src]="user.profile" onerror="this.src='../../../assets/images/image-1.png'" />
+                <img class="edit_btn" src="../../../assets/images/editBtn.png" (click)="editProfilePage()" />
+              </div>
+              <p class="news_text sfProDisplay">{{user?.fullName}}</p>
+            </ion-col>
+            <ion-col size="4" class="pad_0 mainIconDiv">
+            </ion-col>
+          </ion-row>
+        </ion-grid>
+      </div>
+    </div>
+
+    <ion-content class="ioncontent">
+      <div class="background">
+        <div style="padding: 20px 10px">
+          <div class="card">
+
+            <div class="buttonDiv center">
+              <ion-button class="logIn_btn1">Core Service</ion-button>
+              (click)="activeButton='signIn'"
+              [ngClass]="activeButton==='signIn'?'active':''"
+              <ion-button class="logIn_btn2">Premium Service</ion-button>
+              (click)="activeButton='signUp'"
+              [ngClass]="activeButton==='signUp'?'active':''"
+            </div>
+
+            <ion-grid class="pad_0">
+              <ion-row>
+                <ion-col size="3" class="">
+                  <ion-button class="mineDays_btn MicrosoftSansSerif">01</ion-button>
+                  <p class="days_text MicrosoftSansSerif">Days</p>
+                </ion-col>
+                <ion-col size="3" class="">
+                  <ion-button class="mineDays_btn MicrosoftSansSerif">20</ion-button>
+                  <p class="days_text MicrosoftSansSerif">Hrs</p>
+                </ion-col>
+                <ion-col size="3" class="">
+                  <ion-button class="mineDays_btn MicrosoftSansSerif">16</ion-button>
+                  <p class="days_text MicrosoftSansSerif">Min</p>
+                </ion-col>
+                <ion-col size="3" class="">
+                  <ion-button class="mineDays_btn MicrosoftSansSerif">00</ion-button>
+                  <p class="days_text MicrosoftSansSerif">Sec</p>
+                </ion-col>
+              </ion-row>
+            </ion-grid>
+
+            <div class="right">
+              <img class="uesr_img" src="../../../assets/images/image-2.png" (click)="support()" />
+            </div>
+
+            <div class="paymentBackground1">
+              <div class="paymentBackground">
+                <div class="mainpaymentDiv">
+                  <div class="d_flex">
+                    <img class="payment_img" src="../../../assets/images/image-3.png" />
+                    <p class="payment_text sfProDisplay">Payment</p>
+                  </div>
+                  <div>
+                    <img class="next_icon" src="../../../assets/images/nextIcon.png" />
+                  </div>
+                </div>
+              </div>
+
+              <div style="padding: 10px;">
+                <p class="subscribedServices_text sfProDisplay">Subscribed services</p>
+                <div class="mailDiv">
+                  <p class="circle_img"></p>
+                  <p class="mail_text sfProDisplay">Mail</p>
+                </div>
+                <div class="infoDiv">
+                  <p class="circle_img"></p>
+                  <p class="mail_text sfProDisplay">PADI Trainning</p>
+                </div>
+                <div class="infoDiv">
+                  <p class="circle_img"></p>
+                  <p class="mail_text sfProDisplay">Info</p>
+                </div>
+
+                <ion-grid class="pad_0">
+                  <ion-row>
+                    <ion-col size="6" class="pad_0">
+                      <div class="infoDiv">
+                        <img src="../../../assets/images/drillReport.png" />
+                        <p class="mail_text sfProDisplay">Drill Report</p>
+                      </div>
+                    </ion-col>
+                    <ion-col size="6" class="pad_0">
+                      <div class="infoDiv">
+                        <img src="../../../assets/images/dateImg.png" />
+                        <p class="mail_text sfProDisplay">07-02-2024</p>
+                      </div>
+                    </ion-col>
+                  </ion-row>
+
+                  <ion-row>
+                    <ion-col size="6" class="pad_0">
+                      <div class="infoDiv">
+                        <img src="../../../assets/images/priceImg.png" />
+                        <p class="mail_text sfProDisplay">300</p>
+                      </div>
+                    </ion-col>
+                    <ion-col size="6" class="pad_0">
+                      <div class="infoDiv">
+                        <img src="../../../assets/images/pdfImg.png" />
+                        <p class="mail_text sfProDisplay">Agreement PDF</p>
+                      </div>
+                    </ion-col>
+                  </ion-row>
+                </ion-grid>
+
+                <div class="w_100 center" style="padding-top: 10px">
+                  <input name="checkbox" type="checkbox" class="checkBox" name="checkbox" [(ngModel)]="checkbox" />
+
+                  <p class="agreement_text sfProDisplay">I Acknowledge that I have read the <span
+                      style="font-weight: 700;">Agreement.</span></p>
+                </div>
+
+                <div class="center" style="margin-top: 10px;">
+                  <ion-button class="delete_btn sfProDisplay" (click)="pay()">Pay</ion-button>
+                </div>
+
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </ion-content>
+  </div>
+</ion-content> -->
+
+<!------------------------------------------>
+
+<ion-content class="ioncontent1">
+  <div class="headeBackground">
+    <div class="mineBackground toppadding">
+
+      <ion-grid class="pad_0">
+        <ion-row class="center">
+          <ion-col class="pad_0" size="12" sizeLg="6">
+
+            <div style="padding:0px 20px; display: flex">
+              <ion-grid class="pad_0">
+                <ion-row>
+                  <ion-col size="2" class="pad_0">
+                    <ion-icon class="back_icon" (click)="goBack()" name="chevron-back-outline"></ion-icon>
+                  </ion-col>
+                  <ion-col size="8" class="pad_0 center">
+                    <p class="howItWorks_text MicrosoftSansSerif">Services</p>
+                  </ion-col>
+                  <ion-col size="2" class="pad_0">
+                  </ion-col>
+                </ion-row>
+              </ion-grid>
+            </div>
+
+          </ion-col>
+        </ion-row>
+      </ion-grid>
+
+    </div>
+
+    <ion-content class="ioncontent">
+      <div class="background">
+
+        <ion-grid class="pad_0">
+          <ion-row class="center">
+            <ion-col class="pad_0" size="12" sizeLg="6">
+
+              <div style="padding: 20px 10px">
+                <div class="buttonDiv center">
+                  <ion-button class="logIn_btn1" [ngClass]="activeButton==='core'?'activeButton':''"
+                    (click)="getServices('core')">Core
+                    Service</ion-button>
+                  <ion-button class="logIn_btn2" [ngClass]="activeButton==='premium'?'activeButton':''"
+                    (click)="getServices('premium')">Premium Service</ion-button>
+                </div>
+                <div class="card">
+                  <div class="paymentBackground">
+                    <div class="mainpaymentDiv">
+                      <div class="d_flex">
+                        <ion-icon name="ribbon" class="payment_img4"></ion-icon>
+                        <p class="payment_text sfProDisplay">My Services</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="paymentBackground1" *ngFor="let item of mypendingServices">
+                    <div style="padding: 10px;">
+                      <div *ngIf="mypendingServices.length ===0">
+                        <p class="no_pending">No subscribed service</p>
+                      </div>
+                      <div>
+                        <ion-grid class="pad_0" *ngIf="!item.isExpired">
+                          <ion-row>
+                            <ion-col size="3" class="">
+                              <p class="days_text MicrosoftSansSerif">Days</p>
+                              <ion-button class="mineDays_btn MicrosoftSansSerif">{{item?.days}}</ion-button>
+                            </ion-col>
+                            <ion-col size="3" class="">
+                              <p class="days_text MicrosoftSansSerif">Hrs</p>
+                              <ion-button class="mineDays_btn MicrosoftSansSerif">{{item?.hours}}</ion-button>
+                            </ion-col>
+                            <ion-col size="3" class="">
+                              <p class="days_text MicrosoftSansSerif">Min</p>
+                              <ion-button class="mineDays_btn MicrosoftSansSerif">{{item?.minutes}}</ion-button>
+                            </ion-col>
+                            <ion-col size="3" class="">
+                              <p class="days_text MicrosoftSansSerif">Sec</p>
+                              <ion-button class="mineDays_btn MicrosoftSansSerif">{{item?.seconds}}</ion-button>
+                            </ion-col>
+                          </ion-row>
+                        </ion-grid>
+
+                        <div *ngIf="item.isExpired">
+                          <p class="no_pending" style="color: red;">These services are expired.</p>
+                        </div>
+
+                        <div *ngFor="let ser of item.services" class="mailDiv">
+                          <p class="circle_img"></p>
+                          <p class="mail_text sfProDisplay">{{ser.title}}</p>
+                        </div>
+                        <ion-grid class="pad_0">
+                          <ion-row>
+                            <ion-col size="6" class="pad_0">
+                              <div class="infoDiv">
+                                <img src="../../../assets/images/drillReport.png" />
+                                <p class="mail_text sfProDisplay">Drill Report</p>
+                              </div>
+                            </ion-col>
+                            <ion-col size="6" class="pad_0">
+                              <div class="infoDiv">
+                                <img src="../../../assets/images/dateImg.png" />
+                                <p class="mail_text sfProDisplay">{{moment(item.expirydate).format('DD-MM-YYYY')}}</p>
+                              </div>
+                            </ion-col>
+                          </ion-row>
+
+                          <ion-row>
+                            <ion-col size="6" class="pad_0">
+                              <div class="infoDiv">
+                                <img src="../../../assets/images/priceImg.png" />
+                                <p class="mail_text sfProDisplay">{{item.amount}}</p>
+                              </div>
+                            </ion-col>
+                            <ion-col size="6" class="pad_0">
+                              <div class="infoDiv" (click)="downLoadPdf(item)">
+                                <img src="../../../assets/images/pdfImg.png" />
+                                <p class="mail_text sfProDisplay">Agreement PDF</p>
+                              </div>
+                            </ion-col>
+                          </ion-row>
+                        </ion-grid>
+
+                        <!-- <div class="w_100 center" style="padding-top: 10px">
+                    <input name="checkbox" type="checkbox" class="checkBox" name="checkbox" [checked]="item?.checked"
+                      (change)="apllyCondition($event,item)" />
+
+                    <p class="agreement_text sfProDisplay">I Acknowledge that I have read the <span
+                        style="font-weight: 700;" (click)="downLoadPdf(item)">Agreement.</span></p>
+                  </div> -->
+
+                        <!-- <div class="center" style="margin-top: 10px;">
+                    <ion-button class="delete_btn sfProDisplay" (click)="updatePayment(item)">Pay</ion-button>
+                  </div> -->
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+            </ion-col>
+          </ion-row>
+        </ion-grid>
+
+      </div>
+    </ion-content>
+  </div>
+</ion-content>

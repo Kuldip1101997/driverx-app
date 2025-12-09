@@ -1,0 +1,343 @@
+<!-- <ion-content class="ioncontent1">
+  <div class="headeBackground">
+    <div class="mineBackground">
+      <div style="padding:30px 20px 0px 20px; display: flex;">
+        <ion-grid class="pad_0">
+          <ion-row>
+            <ion-col size="4" class="pad_0">
+              <ion-icon class="back_icon" (click)="goBack()" name="chevron-back-outline"></ion-icon>
+            </ion-col>
+            <ion-col size="4" class="pad_0">
+              <div style="position: relative;">
+                <img class="profile_img" [src]="user.profile" onerror="this.src='../../../assets/images/image-1.png'" />
+                <img class="edit_btn" src="../../../assets/images/editBtn.png" (click)="edit()" />
+              </div>
+              <p class="news_text sfProDisplay">{{name}}</p>
+            </ion-col>
+            <ion-col size="4" class="pad_0 mainIconDiv">
+              <img class="notification_icon" src="../../../assets/images/notificationIcon.png" />
+              <img class="download_icon" src="../../../assets/images/downloadIcon.png" />
+            </ion-col>
+          </ion-row>
+        </ion-grid>
+      </div>
+    </div>
+
+    <ion-content class="ioncontent">
+      <div class="background">
+        <div style="padding:20px 10px;">
+          <div class="card">
+            <ion-grid class="pad_0">
+              <ion-row>
+                <ion-col size="3" class="">
+                  <ion-button class="mineDays_btn MicrosoftSansSerif">01</ion-button>
+                  <p class="days_text MicrosoftSansSerif">Days</p>
+                </ion-col>
+                <ion-col size="3" class="">
+                  <ion-button class="mineDays_btn MicrosoftSansSerif">20</ion-button>
+                  <p class="days_text MicrosoftSansSerif">Hrs</p>
+                </ion-col>
+                <ion-col size="3" class="">
+                  <ion-button class="mineDays_btn MicrosoftSansSerif">16</ion-button>
+                  <p class="days_text MicrosoftSansSerif">Min</p>
+                </ion-col>
+                <ion-col size="3" class="">
+                  <ion-button class="mineDays_btn MicrosoftSansSerif">00</ion-button>
+                  <p class="days_text MicrosoftSansSerif">Sec</p>
+                </ion-col>
+              </ion-row>
+            </ion-grid>
+            <div style="display: flex; justify-content: flex-end; align-items: flex-start; margin-bottom: 80px;">
+              <ion-fab slot="fixed" horizontal="right" vertical="right">
+                <ion-fab-button>
+                  <img class="uesr_img" src="../../../assets/images/image-2.png" />
+                </ion-fab-button>
+                <ion-fab-list side="bottom">
+                  <ion-fab-button>
+                    <img class="uesr_img1" src="../../../assets/images/image-2.png" (click)="support()" />
+                  </ion-fab-button>
+                </ion-fab-list>
+                <ion-fab-list side="start">
+                  <ion-fab-button>
+                    <div class="faq_div">
+                      <img class="faq_img" src="../../../assets/images/faq.png" (click)="faq()" />
+                    </div>
+                  </ion-fab-button>
+                </ion-fab-list>
+              </ion-fab>
+            </div>
+
+            <div class="paymentBackground" (click)="paymentPage()">
+              <div class="mainpaymentDiv">
+                <div class="d_flex">
+                  <img class="payment_img" src="../../../assets/images/image-3.png" />
+                  <p class="payment_text MicrosoftSansSerif">Payment</p>
+                </div>
+                <div>
+                  <img class="next_icon" src="../../../assets/images/nextIcon.png" />
+                </div>
+              </div>
+            </div>
+
+            <div class="paymentBackground" (click)="HowItWorksPage()">
+              <div class="mainpaymentDiv">
+                <div class="d_flex">
+                  <img class="payment_img1" src="../../../assets/images/image-4.png" />
+                  <p class="payment_text MicrosoftSansSerif">How it works</p>
+                </div>
+                <div>
+                  <img class="next_icon" src="../../../assets/images/nextIcon.png" />
+                </div>
+              </div>
+            </div>
+
+            <div class="paymentBackground" (click)="PrivacyPoliciesPage()">
+              <div class="mainpaymentDiv">
+                <div class="d_flex">
+                  <img class="payment_img2" src="../../../assets/images/image-5.png" />
+                  <p class="payment_text MicrosoftSansSerif">Privacy policies</p>
+                </div>
+                <div>
+                  <img class="next_icon" src="../../../assets/images/nextIcon.png" />
+                </div>
+              </div>
+            </div>
+
+            <div class="paymentBackground" (click)="termsAndConditionspage()">
+              <div class="mainpaymentDiv">
+                <div class="d_flex">
+                  <img class="payment_img3" src="../../../assets/images/image-6.png" />
+                  <p class="payment_text MicrosoftSansSerif">Terms and conditions</p>
+                </div>
+                <div>
+                  <img class="next_icon" src="../../../assets/images/nextIcon.png" />
+                </div>
+              </div>
+            </div>
+
+            <div style="position: relative; margin-top: 10px;" (click)="deleteccountpopup=true">
+              <ion-button class="delete_btn MicrosoftSansSerif">Delete
+                Account</ion-button>
+              <img class="delete_icon" src="../../../assets/images/deleteIcon.png" />
+            </div>
+            <div style="position: relative; margin-top: 10px;" (click)="SignOutpop()">
+              <ion-button class="delete_btn MicrosoftSansSerif">Sign Out</ion-button>
+              <img class="signout_icon" src="../../../assets/images/signout.png" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </ion-content>
+  </div>
+  <ion-alert isOpen={{openalert}} class="custom-alert" header="Are you sure?" [buttons]="alertButtons"
+    (didDismiss)="openalert=false" mode="ios"></ion-alert>
+
+  <ion-alert isOpen={{deleteccountpopup}} class="custom-alert"
+    header="Are you sure you want to delete your account? All your data will be erased from DiverX records permanently"
+    (didDismiss)="deleteccountpopup=false" [buttons]="alertButtonss" mode="ios"></ion-alert>
+</ion-content> -->
+
+<!-- ---------------------->
+
+<div class="mineBackground toppadding">
+
+  <ion-grid class="pad_0">
+    <ion-row class="center">
+      <ion-col class="pad_0" size="12" sizeLg="6">
+
+        <div style=" display: flex;">
+          <ion-grid class="pad_0 ">
+            <ion-row style="position: relative;">
+              <!-- <ion-col size="2" class="pad_0"> -->
+              <ion-icon class="back_icon" (click)="goBack()" name="chevron-back-outline"></ion-icon>
+              <!-- </ion-col> -->
+              <!-- <ion-col size="8" class="pad_0"> -->
+              <div class="center flex_col w_100 toppadding" style="padding: 20px; " *ngIf="this.user?.phone">
+                <ion-avatar style="position: relative;" #card class="profile_img">
+                  <img [src]="user.profile" onerror="this.src='../../../assets/images/profile-default.png'" />
+                  <img class="edit_btn" src="../../../assets/images/editBtn.png" (click)="edit()" />
+                </ion-avatar>
+                <p class="news_text sfProDisplay">{{name}}</p>
+              </div>
+              <div class="center flex_col w_100 toppadding" style="padding: 20px; " *ngIf="!this.user?.phone">
+                <p class="news_text sfProDisplay">Setting</p>
+              </div>
+              <!-- </ion-col> -->
+              <!-- <ion-col size="2" class="pad_0 mainIconDiv"> -->
+              <!-- <img class="notification_icon" src="../../../assets/images/notificationIcon.png" />
+          <img class="download_icon" src="../../../assets/images/downloadIcon.png" /> -->
+              <!-- </ion-col> -->
+            </ion-row>
+          </ion-grid>
+        </div>
+
+      </ion-col>
+    </ion-row>
+  </ion-grid>
+
+</div>
+
+<ion-content class="ioncontent1">
+
+  <ion-grid class="pad_0">
+    <ion-row class="center">
+      <ion-col class="pad_0" size="12" sizeLg="6">
+
+        <div class="background">
+          <div style="padding: 20px">
+            <div class="card">
+              <!-- <ion-grid class="pad_0">
+          <ion-row>
+            <ion-col size="3" class="">
+              <ion-button class="mineDays_btn MicrosoftSansSerif">01</ion-button>
+              <p class="days_text MicrosoftSansSerif">Days</p>
+            </ion-col>
+            <ion-col size="3" class="">
+              <ion-button class="mineDays_btn MicrosoftSansSerif">20</ion-button>
+              <p class="days_text MicrosoftSansSerif">Hrs</p>
+            </ion-col>
+            <ion-col size="3" class="">
+              <ion-button class="mineDays_btn MicrosoftSansSerif">16</ion-button>
+              <p class="days_text MicrosoftSansSerif">Min</p>
+            </ion-col>
+            <ion-col size="3" class="">
+              <ion-button class="mineDays_btn MicrosoftSansSerif">00</ion-button>
+              <p class="days_text MicrosoftSansSerif">Sec</p>
+            </ion-col>
+          </ion-row>
+        </ion-grid> -->
+              <div class="mineUserDiv" *ngIf="this.user?.phone">
+                <div class="center flex_col">
+                  <div class="mineDollarIcon">
+                    <p class="dollar_icon" (click)="offlineEarnings()">{{currencySymbol}}</p>
+
+                  </div>
+                  <p class="payment_text MicrosoftSansSerif" style="margin-left: 0px;font-weight: 700;">Offline Earning
+                  </p>
+                </div>
+
+                <div style="display: flex; justify-content: flex-end; align-items: flex-start; margin-bottom: 80px;">
+                  <ion-fab slot="fixed" horizontal="right" vertical="right">
+                    <ion-fab-button>
+                      <img class="uesr_img" src="../../../assets/images/image-2.png" />
+                    </ion-fab-button>
+                    <ion-fab-list side="bottom">
+                      <ion-fab-button>
+                        <img class="uesr_img1" src="../../../assets/images/image-2.png" (click)="support()" />
+                      </ion-fab-button>
+                    </ion-fab-list>
+                    <ion-fab-list side="start">
+                      <ion-fab-button>
+                        <div class="faq_div">
+                          <img class="faq_img" src="../../../assets/images/faq.png" (click)="faq()" />
+                        </div>
+                      </ion-fab-button>
+                    </ion-fab-list>
+                  </ion-fab>
+                </div>
+              </div>
+
+              <div class="paymentBackground" (click)="myservices()" *ngIf="this.user?.phone">
+                <div class="mainpaymentDiv">
+                  <div class="d_flex">
+                    <ion-icon name="ribbon" class="payment_img4"></ion-icon>
+                    <!-- <img class="payment_img" src="../../../assets/images/image-3.png" /> -->
+                    <p class="payment_text MicrosoftSansSerif">My Services</p>
+                  </div>
+                  <div>
+                    <img class="next_icon" src="../../../assets/images/nextIcon.png" />
+                  </div>
+                </div>
+              </div>
+
+              <div class="paymentBackground" (click)="paymentPage()" *ngIf="this.user?.phone">
+                <div class="mainpaymentDiv">
+                  <div class="d_flex">
+                    <img class="payment_img" src="../../../assets/images/image-3.png" />
+                    <p class="payment_text MicrosoftSansSerif">Payment</p>
+                  </div>
+                  <div>
+                    <img class="next_icon" src="../../../assets/images/nextIcon.png" />
+                  </div>
+                </div>
+              </div>
+
+              <div class="paymentBackground" (click)="HowItWorksPage()">
+                <div class="mainpaymentDiv">
+                  <div class="d_flex">
+                    <img class="payment_img1" src="../../../assets/images/image-4.png" />
+                    <p class="payment_text MicrosoftSansSerif">How it works</p>
+                  </div>
+                  <div>
+                    <img class="next_icon" src="../../../assets/images/nextIcon.png" />
+                  </div>
+                </div>
+              </div>
+
+              <div class="paymentBackground" (click)="PrivacyPoliciesPage()">
+                <div class="mainpaymentDiv">
+                  <div class="d_flex">
+                    <img class="payment_img2" src="../../../assets/images/image-5.png" />
+                    <p class="payment_text MicrosoftSansSerif">Privacy policies</p>
+                  </div>
+                  <div>
+
+                    <img class="next_icon" src="../../../assets/images/nextIcon.png" />
+                  </div>
+                </div>
+              </div>
+
+              <div class="paymentBackground" (click)="termsAndConditionspage()">
+                <div class="mainpaymentDiv">
+                  <div class="d_flex">
+                    <img class="payment_img3" src="../../../assets/images/image-6.png" />
+                    <p class="payment_text MicrosoftSansSerif">Terms and conditions</p>
+                  </div>
+                  <div>
+                    
+                    <img class="next_icon" src="../../../assets/images/nextIcon.png" />
+                  </div>
+                </div>
+              </div>
+
+
+              <div class="paymentBackground" (click)="faq()" *ngIf="!this.user?.phone">
+                <div class="mainpaymentDiv">
+                  <div class="d_flex">
+                    <img class="payment_img3" src="../../../assets/images/faq.png" />
+                    <p class="payment_text MicrosoftSansSerif">FAQ</p>
+                  </div>
+                  <div>
+                    <img class="next_icon" src="../../../assets/images/nextIcon.png" />
+                  </div>
+                </div>
+              </div>
+
+              <div style="position: relative; margin-top: 10px;" (click)="deleteccountpopup=true" *ngIf="this.user?.phone">
+                <ion-button class="delete_btn MicrosoftSansSerif">
+                  <ion-icon style="color: white;" name="trash" lot="start"></ion-icon> Delete
+                  Account</ion-button>
+                <!-- <img class="delete_icon" src="../../../assets/images/deleteIcon.png" /> -->
+              </div>
+              <div style="position: relative; margin-top: 10px;" (click)="SignOutpop()" *ngIf="this.user?.phone">
+                <ion-button class="delete_btn MicrosoftSansSerif">
+                  <ion-icon style="color: white;" slot="start" name="log-out"></ion-icon>Sign Out</ion-button>
+                <!-- <img class="signout_icon" src="../../../assets/images/signout.png" /> -->
+              </div>
+            </div>
+
+            <ion-alert isOpen={{openalert}} class="custom-alert" header="Are you sure?" [buttons]="alertButtons"
+              (didDismiss)="openalert=false" mode="ios"></ion-alert>
+
+            <ion-alert isOpen={{deleteccountpopup}} class="custom-alert"
+              header="Are you sure you want to delete your account? All your data will be erased from DiverX records permanently"
+              (didDismiss)="deleteccountpopup=false" [buttons]="alertButtonss" mode="ios"></ion-alert>
+          </div>
+        </div>
+
+     
+      </ion-col>
+    </ion-row>
+  </ion-grid>
+
+</ion-content>

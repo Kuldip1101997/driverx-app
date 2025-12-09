@@ -1,0 +1,117 @@
+<!-- <ion-content class="ioncontent1">
+  <div class="headeBackground">
+    <div class="mineBackground">
+      <div class="mineProfileDiv">
+        <p class="diverX_text sonsieOne">DiverX</p>
+        <div (click)="rout()"> <img class="user" src="../../../assets/images/user.png" /></div>
+      </div>
+      <div class="searchbarDiv">
+        <ion-searchbar class="solway" (ionInput)="searchEventFired($event)"
+          placeholder="Search for services...."></ion-searchbar>
+      </div>
+    </div>
+
+    <ion-content class="ioncontent">
+      <div class="background">
+        <div style="padding: 20px">
+          <div class="card">
+            <p class="welcome_text MicrosoftSansSerif">Core services</p>
+            <ion-grid class="pad_0">
+              <ion-row style="display: flex;justify-content: space-evenly; padding: 10px 0px 0px 0px;">
+                <ion-col size="3" class="pad_0 center flex_col" *ngFor="let item of coreService">
+                  <div class="iconcov" (click)="servicepage(item.title,'core')">
+                    <img src={{item.icon}} class="icon" />
+                  </div>
+                  <p class="icontxt">{{item.title}}</p>
+                </ion-col>
+              </ion-row>
+            </ion-grid>
+          </div>
+          <div class="card">
+            <p class="welcome_text MicrosoftSansSerif">Premium services</p>
+            <ion-grid class="pad_0">
+              <ion-row style="display: flex;justify-content: space-evenly; padding: 10px 0px 0px 0px;">
+                <ion-col size="3" class="pad_0 center flex_col" *ngFor="let item of premiumServiceData">
+                  <div class="iconcov" (click)="servicepage(item.title,'Premium')">
+                    <img src={{item.icon}} class="icon" />
+                  </div>
+                  <p class="icontxt">{{item.title}}</p>
+                </ion-col>
+              </ion-row>
+            </ion-grid>
+          </div>
+        </div>
+      </div>
+    </ion-content>
+  </div>
+</ion-content> -->
+
+<!-- <div class="headeBackground"> -->
+
+<div class="mineBackground toppadding">
+  <ion-grid class="pad_0">
+    <ion-row class="center">
+      <ion-col class="pad_0" size="12" sizeLg="6">
+        <div class="mineProfileDiv">
+          <p class="diverX_text sonsieOne">DiverX</p>
+          <ion-avatar (click)="rout()" #card class="user" *ngIf="this.user?.phone">
+            <img [src]="user.profile" onerror="this.src='../../../assets/images/profile-default.png'" />
+          </ion-avatar>
+        </div>
+        <div class="searchbarDiv">
+          <ion-searchbar class="solway" (ionInput)="searchEventFired($event)"
+            placeholder="Search for services...."></ion-searchbar>
+        </div>
+      </ion-col>
+    </ion-row>
+  </ion-grid>
+</div>
+
+<ion-content class="ioncontent1">
+
+
+  <!-- <ion-content class="ioncontent"> -->
+  <ion-grid class="pad_0">
+    <ion-row class="center">
+      <ion-col class="pad_0" size="12" sizeLg="6">
+
+
+        <div class="background">
+          <div style="padding: 10px">
+            <div class="card">
+              <p class="welcome_text MicrosoftSansSerif">Core services</p>
+              <ion-grid class="pad_0">
+                <ion-row style="display: flex; padding: 10px 0px 0px 0px;">
+                  <ion-col size="3" class="pad_0 center flex_col" *ngFor="let item of coreService"
+                    style="justify-content: start;" [ngStyle]="{'filter':item?.isSerch|| 'blur(0px)' }">
+                    <div class="iconcov" (click)="servicepage(item)">
+                      <img [src]="'../../../assets/images/'+item.icon+'.png'" class="icon" />
+                    </div>
+                    <p class="icontxt">{{item.title}}</p>
+                  </ion-col>
+                </ion-row>
+              </ion-grid>
+            </div>
+            <div class="card">
+              <p class="welcome_text MicrosoftSansSerif">Premium services</p>
+              <ion-grid class="pad_0">
+                <ion-row style="display: flex; padding: 10px 0px 0px 0px;">
+                  <ion-col size="3" class="pad_0 center flex_col" *ngFor="let item of premiumServiceData"
+                    style="justify-content: start;" [ngStyle]="{'filter':item?.isSerch|| 'blur(0px)' }">
+                    <div class="iconcov" (click)="servicepage(item)">
+                      <img [src]="'../../../assets/images/'+item.icon+'.png'" class="icon" />
+                    </div>
+                    <p class="icontxt">{{item.title}}</p>
+                  </ion-col>
+                </ion-row>
+              </ion-grid>
+            </div>
+          </div>
+        </div>
+        <!-- </ion-content> -->
+        <!-- </div> -->
+      </ion-col>
+    </ion-row>
+  </ion-grid>
+</ion-content>
+<!-- </div> -->

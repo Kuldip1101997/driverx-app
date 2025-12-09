@@ -1,0 +1,179 @@
+<!-- <ion-content class="ioncontent1">
+  <div class="headeBackground">
+    <div class="mineBackground">
+      <div class="mineProfileDiv">
+        <div class="center">
+          <ion-icon class="back_icon" name="chevron-back-outline" (click)="goBack()"></ion-icon>
+          <p class="diverX_text sonsieOne">DiverX</p>
+        </div>
+        <ion-avatar (click)="editProfilePage()" #card class="user">
+          <img [src]="user.profile" onerror="this.src='../../../assets/images/user.png'" />
+        </ion-avatar>
+      </div>
+      <div class="centerlogo" style="margin-top: 30px">
+        <div class="iconcov">
+          <img [src]="'../../../assets/images/'+icon+'.png'" class="icon" />
+        </div>
+        <div style="z-index: 100">
+          <p class="icontxt">{{userData?.title || userData?.subtitle}}</p>
+        </div>
+      </div>
+    </div>
+
+    <ion-content class="ioncontent">
+      <div class="background">
+        <div style="padding: 20px">
+          <div class="card">
+            <p class="welcome_text MicrosoftSansSerif">{{userData?.content || userData?.subcontent}}</p>
+          </div>
+          <div class="imgcard" *ngIf="samplaimg.length>0">
+            <p class="samtxt sfProDisplay">Samples</p>
+            <ion-row>
+              <div class="samimgcov">
+                <div *ngFor="let item of samplaimg">
+                  <ion-img class="samimg" src="{{item}}"> </ion-img>
+                </div>
+              </div>
+            </ion-row>
+          </div>
+          <ion-button class="delete_btn MicrosoftSansSerif">Continue to Admin WhatsApp</ion-button>
+        </div>
+      </div>
+    </ion-content>
+  </div>
+</ion-content> -->
+
+<!----------------------------------------------------->
+
+<div class="mineBackground" *ngIf="imagShow">
+
+  <ion-grid class="pad_0">
+    <ion-row class="center">
+      <ion-col class="pad_0" size="12" sizeLg="6">
+
+        <div class="mineProfileDiv toppadding">
+          <div class="center">
+            <ion-icon class="back_icon" name="chevron-back-outline" (click)="goBack()"></ion-icon>
+            <p class="diverX_text sonsieOne">DiverX</p>
+          </div>
+          <ion-avatar (click)="editProfilePage()" #card class="user">
+            <img [src]="user.profile" onerror="this.src='../../../assets/images/profile-default.png'" />
+          </ion-avatar>
+        </div>
+        <div class="centerlogo" style="margin-top: 30px" *ngIf="userData?.title || userData?.subtitle">
+          <div class="iconcov">
+            <img [src]="'../../../assets/images/'+icon+'.png'" class="icon" />
+            <p class="icontxt">{{userData?.title || userData?.subtitle}}</p>
+          </div>
+
+        </div>
+
+      </ion-col>
+    </ion-row>
+  </ion-grid>
+
+</div>
+
+<ion-content class="ioncontent1">
+  <div class="background">
+
+    <ion-grid class="pad_0" *ngIf="userData?.title || userData?.subtitle">
+      <ion-row class="center">
+        <ion-col class="pad_0" size="12" sizeLg="6">
+
+          <div style="padding: 20px">
+
+            <div class="card">
+              <!-- <div style="z-index: 100;width: 100%;font-size: 18px;">
+          <p class="icontxt">{{userData?.title || userData?.subtitle}}</p>
+        </div> -->
+              <p class="welcome_text MicrosoftSansSerif">{{userData?.content || userData?.subcontent}}</p>
+            </div>
+
+            <!-- <ion-radio-group style="width: 90%;" value="selectedSubservice" name="'services"
+              *ngIf="userData?.subservice?.length>0">
+              <div class="radiocov" *ngFor="let item of userData?.subservice;let i = index">
+                <ion-radio style="width: 100%;" [value]="item?.subtitle" aria-label="Custom checkbox"
+                  labelPlacement="end" (click)="selectedSubservice=item?.subtitle">
+                  <p class="radiotxt">
+                    {{item.subtitle}}
+                  </p>
+                </ion-radio>
+              </div>
+            </ion-radio-group> -->
+
+
+            <!-- <ion-radio-group style="width: 90%;" value="selectedSubservice" name="'services"
+              *ngIf="userData?.subservice?.length>0"> -->
+            <div [ngClass]="selectedSubservice===item?.subtitle?'radiocov1':'radiocov2'"
+              *ngFor="let item of userData?.subservice;let i = index" (click)="selectedSubservice=item?.subtitle">
+              <!-- <ion-radio style="width: 100%;" [value]="item?.subtitle" aria-label="Custom checkbox" labelPlacement="end"
+                (click)="selectedSubservice=item?.subtitle"> -->
+              <div [ngClass]="selectedSubservice===item?.subtitle?'checkBox':'checkBox1'"></div>
+
+              <p [ngClass]="selectedSubservice===item?.subtitle?'radiotxt2':'radiotxt1'">
+                {{item.subtitle}}
+              </p>
+              <!-- </ion-radio> -->
+            </div>
+            <!-- </ion-radio-group> -->
+
+            <div class="imgcard" *ngIf="samplaimg.length>0">
+              <p class="samtxt sfProDisplay">Samples</p>
+              <ion-row>
+                <div class="samimgcov">
+                  <div *ngFor="let item of samplaimg">
+                    <ion-img class="samimg" src="{{item}}"> </ion-img>
+                  </div>
+                </div>
+              </ion-row>
+            </div>
+            <ion-button class="delete_btn MicrosoftSansSerif" (click)="whatsapp()">Continue to Admin
+              WhatsApp</ion-button>
+          </div>
+
+          <ion-modal [isOpen]="isModal" (didDismiss)="isModal=false">
+            <ng-template>
+              <ion-content class="modalContainer">
+                <ion-toolbar>
+                  <ion-title>Join with us</ion-title>
+                  <ion-buttons slot="end">
+                    <ion-button style="color: white;" (click)="isModal=false"><ion-icon style="color: white;"  name="close-circle-outline"></ion-icon></ion-button>
+                  </ion-buttons>
+                </ion-toolbar>
+                <form style=" padding: 10px 20px 0px 20px;" #contactform="ngForm">
+                  <p style="color:black; font-weight: 700;">Share your WhatsApp number to connect directly with the dive team.</p>
+                  <div class="ionSelect">
+                    <div class="w_100 right" style="padding-right: 10px">
+                      <ngx-select-dropdown class="w_100" style="background-color: transparent;" [config]="config"
+                        name="contry" (change)="selectionChanged($event)" [(ngModel)]="formModel.contry"
+                        #contry="ngModel" required [options]="allContryCode"></ngx-select-dropdown>
+                    </div>
+                  </div>
+                  <p class="validField" *ngIf="submitted&&contry?.errors?.['required']">Country code is required</p>
+                  <ion-input class="contactNumber MicrosoftSansSerif" type="Number" label="Whatsapp Number"
+                    label-placement="floating" fill="outline" placeholder="Enter Whatsapp Number" name="number"
+                    [(ngModel)]="formModel.number" #number="ngModel" required></ion-input>
+                  <p class="validField" *ngIf="submitted&&number?.errors?.['required']">Number is required</p>
+                </form>
+              </ion-content>
+              <div (click)="whatsapp2(contactform)" style="width: 100%;">
+                <ion-toolbar style="width: 100%;">
+                  <div style="display: flex;justify-content: center;width: 100%;">
+                    <p style="color: white;font-weight: 700;text-align: center;">Continue to Admin whatsapp</p>
+                    <!-- <ion-icon style="color:white; padding-right: 10px;font-size: 20px;"
+                      name="arrow-forward-outline"></ion-icon> -->
+                  </div>
+
+                </ion-toolbar>
+              </div>
+            </ng-template>
+          </ion-modal>
+
+
+        </ion-col>
+      </ion-row>
+    </ion-grid>
+
+  </div>
+</ion-content>

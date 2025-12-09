@@ -1,0 +1,7 @@
+{
+  "name": "DiverX",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}

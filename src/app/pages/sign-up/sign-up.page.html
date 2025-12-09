@@ -1,0 +1,125 @@
+<ion-content>
+  <div class="mineBackground toppadding">
+
+    <ion-grid class="pad_0">
+      <ion-row class="center">
+        <ion-col class="pad_0" size="12" sizeLg="6">
+
+          <div class="start" style="height: -webkit-fill-available">
+            <p class="diverX_text sonsieOne">DiverX</p>
+          </div>
+
+        </ion-col>
+      </ion-row>
+    </ion-grid>
+
+    <div class="headeBackground">
+
+      <ion-grid class="pad_0">
+        <ion-row class="center">
+          <ion-col class="pad_0" size="12" sizeLg="6">
+
+            <div class="center" style="margin-top: -75px">
+              <!-- style="margin-top: -75px;" -->
+              <img class="logo" src="../../../assets/images/Logo.png" />
+            </div>
+            <div style="padding: 10px">
+              <div class="card">
+                <p class="welcome_text eudoxusSans">Create an account to continue!</p>
+                <form #submits="ngForm">
+                  <ion-input class="fullName MicrosoftSansSerif" type="text" label="Full Name"
+                    label-placement="floating" fill="outline" placeholder="Enter Full Name" name="fullname"
+                    [(ngModel)]="formModel.fullname" #name="ngModel" required maxlength="30"></ion-input>
+
+                  <p class="validField" *ngIf="submitted && name?.errors?.['required']">FullName is
+                    required</p>
+
+                  <ion-input class="email MicrosoftSansSerif" type="email" label="Email address"
+                    label-placement="floating" fill="outline" placeholder="Enter Email Address"
+                    pattern="[A-Za-z0-9._%+-]{3,}@[a-zA-Z]{3,}([.]{1}[a-zA-Z]{2,}|[.]{1}[a-zA-Z]{2,}[.]{1}[a-zA-Z]{2,})"
+                    name="email" [(ngModel)]="formModel.email" #email="ngModel" required maxlength="30"></ion-input>
+                  <!-- pattern="^[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,4}$" -->
+                  <p class="validField" *ngIf="submitted&&email?.errors?.['required']">Email is required</p>
+                  <p class="validField" *ngIf="submitted && email?.errors?.['pattern']">Invalid your email</p>
+
+                  <div class="ionSelect">
+                    <div class="w_100 right" style="padding-right: 10px">
+                      <ngx-select-dropdown class="w_100" style="background-color: transparent;" [config]="config"
+                        name="contry" (change)="selectionChanged($event)" [(ngModel)]="formModel.contry"
+                        #contry="ngModel" required [options]="allContryCode"></ngx-select-dropdown>
+
+                      <!-- <ion-select class="ionSelectOption w_100" name="contry" [(ngModel)]="formModel.contry"
+                  (ngModelChange)="contryList($event)" [value]="formModel.contry" #code="ngModel"
+                  placeholder="Country Code" required>
+                  <ion-select-option [value]="item" *ngFor="let item of allContryCode">
+                    {{item.dial_code}}{{' '}}{{item.name}}
+
+                  </ion-select-option>
+                </ion-select> -->
+                    </div>
+                  </div>
+
+                  <p class="validField" *ngIf="submitted&&contry?.errors?.['required']">Country code is required</p>
+
+                  <ion-input class="contactNumber MicrosoftSansSerif" type="Number" label="Contact Number"
+                    label-placement="floating" fill="outline" placeholder="Enter Contact Number" name="number"
+                    [(ngModel)]="formModel.number" #number="ngModel" required></ion-input>
+
+                  <p class="validField" *ngIf="submitted&&number?.errors?.['required']">Number is required</p>
+
+                  <div style="position: relative">
+                    <ion-input class="password MicrosoftSansSerif" [type]="passwordTypeInput" label="Password"
+                      label-placement="floating" fill="outline" placeholder="Enter Password" name="password"
+                      [(ngModel)]="formModel.password" #password="ngModel" required maxlength="10"></ion-input>
+                    <p class="validField" *ngIf="submitted&&password?.errors?.['required']">Password is required</p>
+                    <button item-end class="btn_eye_icon" (click)="togglePasswordMode()">
+                      <ion-icon [name]="iconpassword" class="eye-offOutline_icon"></ion-icon>
+                    </button>
+                  </div>
+
+                  <div>
+                    <ion-input *ngIf="!sendotp" class="contactNumber MicrosoftSansSerif" type="Number"
+                      label="OTP Verification" label-placement="floating" fill="outline"
+                      placeholder="Enter OTP Verification" name="otp" [(ngModel)]="formModel.otp" #otp="ngModel"
+                      [required]="sendotp"></ion-input>
+                    <!-- <p class="validField" *ngIf="!sendotp && submitted && formModel.otp === '' ">OTP Verification</p> -->
+                  </div>
+
+                  <div class="w_100" style="padding-top: 10px;  justify-content: flex-start;
+            align-items: center;
+            display: flex;">
+                    <input name="checkbox" type="checkbox" class="checkBox" required [(ngModel)]="formModel.checkbox"
+                      #checkbox="ngModel" name="checkbox" />
+
+                    <p class="termsOfService mar_0 MicrosoftSansSerif">
+                      I agree to the
+                      <span style="color: #017a8e" (click)="terms()">Terms of Service</span> and
+                      <span style="color: #017a8e" (click)="policy()">Privacy Policy</span>
+                    </p>
+                  </div>
+                  <p class="validField" *ngIf="submitted && checkbox?.errors?.['required']">Please review and agree to
+                    Terms&Conditions</p>
+
+
+                  <ion-button class="login_btn sfProDisplay" (click)="submit(submits)" *ngIf="sendotp">Send
+                    OTP</ion-button>
+                  <ion-button class="login_btn sfProDisplay" [disabled]="formModel?.otp?.length !== 4" (click)="submitdata(submits)"
+                    *ngIf="!sendotp">Signup</ion-button>
+
+                  <div class="center" style="padding-top: 10px">
+                    <p class="signup_text eudoxusSans">
+                      Already have an account ?
+                      <span style="font-weight: 700" (click)="signInPage()">Signin</span>
+                    </p>
+                  </div>
+                </form>
+              </div>
+            </div>
+
+          </ion-col>
+        </ion-row>
+      </ion-grid>
+
+    </div>
+  </div>
+</ion-content>

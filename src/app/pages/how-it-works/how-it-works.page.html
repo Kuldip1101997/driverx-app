@@ -1,0 +1,181 @@
+<!-- <ion-content class="ioncontent1">
+  <div class="headeBackground">
+    <div class="mineBackground">
+      <div style="padding:30px 20px 0px 20px; display: flex;">
+        <ion-grid class="pad_0">
+          <ion-row>
+            <ion-col size="4" class="pad_0">
+              <ion-icon class="back_icon" (click)="goBack()" name="chevron-back-outline"></ion-icon>
+            </ion-col>
+            <ion-col size="4" class="pad_0">
+              <div style="position: relative;">
+                <img class="profile_img" [src]="user.profile" onerror="this.src='../../../assets/images/image-1.png'" />
+                <img class="edit_btn" src="../../../assets/images/editBtn.png" (click)="editProfilePage()" />
+              </div>
+              <p class="news_text sfProDisplay">{{user?.fullName}}</p>
+            </ion-col>
+            <ion-col size="4" class="pad_0 mainIconDiv">
+            </ion-col>
+          </ion-row>
+        </ion-grid>
+      </div>
+    </div>
+
+    <ion-content class="ioncontent">
+      <div class="background">
+        <div style="padding:20px 15px;">
+          <div class="card">
+            <p class="howItWorks_text MicrosoftSansSerif">How it works</p>
+            <p class="loremIpsum_text">Lorem ipsum dolor sit amet consectetur. Faucibus
+              consequat neque aliquam tortor.
+              Tempus congue mattis
+              magna sagittis viverra amet lacus. Quisque condimentum orci non sagittis suspendisse tempus vulputate
+              nisi. Amet aliquam adipiscing senectus leo. Diam pharetra in pulvinar risus nibh. Venenatis justo morbi
+              sagittis enim felis morbi amet nulla. Venenatis sit ultricies gravida odio cursus orci tempus vitae
+              aliquet. In aliquet ultrices non netus est urna lobortis nunc. Consequat metus accumsan vulputate elit
+              lobortis risus semper accumsan. Nunc eget nibh aliquet congue pellentesque vitae turpis sit vel. Morbi
+              quis laoreet adipiscing sit bibendum mauris. Facilisi massa vitae hendrerit mauris quis neque.</p>
+          </div>
+        </div>
+      </div>
+    </ion-content>
+  </div>
+</ion-content> -->
+
+
+<!--------------------------------->
+
+<ion-content class="ioncontent1">
+  <div class="headeBackground">
+    <div class="mineBackground toppadding">
+
+      <ion-grid class="pad_0">
+        <ion-row class="center">
+          <ion-col class="pad_0" size="12" sizeLg="6">
+
+            <div style="padding:0px 20px; display: flex">
+              <ion-grid class="pad_0">
+                <ion-row>
+                  <ion-col size="2" class="pad_0">
+                    <ion-icon class="back_icon" (click)="goBack()" name="chevron-back-outline"></ion-icon>
+                  </ion-col>
+                  <ion-col size="8" class="pad_0 center">
+                    <p class="howItWorks_text MicrosoftSansSerif">How it works</p>
+                  </ion-col>
+                  <ion-col size="2" class="pad_0">
+                  </ion-col>
+                </ion-row>
+              </ion-grid>
+            </div>
+
+          </ion-col>
+        </ion-row>
+      </ion-grid>
+    </div>
+
+    <ion-content class="ioncontent">
+      <div class="background">
+
+        <ion-grid class="pad_0">
+          <ion-row class="center">
+            <ion-col class="pad_0" size="12" sizeLg="6">
+
+              <div style="padding:20px 15px;">
+                <div class="card">
+                  <p class="howItWorks_text1 MicrosoftSansSerif">How it works</p>
+                  <p class="loremIpsum_text">
+                    The DiverX app, developed by Twinhatch Private Limited, is designed to serve divers and diving
+                    professionals by offering a range of features to enhance their career, safety, and access to
+                    essential
+                    services. Here's how the app works:</p>
+
+                  <p class="howItWorks_text2 MicrosoftSansSerif">1. Account Creation</p>
+                  <p class="loremIpsum_text1">
+                    To get started, download the DiverX app and create an account. You’ll need to provide basic personal
+                    information like your name, email address, and contact information. Verification may be required
+                    through
+                    OTP (One-Time Password) to ensure account security.</p>
+
+                  <p class="howItWorks_text2 MicrosoftSansSerif">2. Profile Setup</p>
+                  <p class="loremIpsum_text1">
+                    Once your account is created, you can set up your profile by adding detailed information such as:
+                  </p>
+                  <ul>
+                    <li class="loremIpsum_text1">Dive certifications (e.g., PADI, Commercial Diving certifications)</li>
+                    <li class="loremIpsum_text1">Medical records related to diving</li>
+                    <li class="loremIpsum_text1">Your CV and job experience This information helps to build a
+                      professional
+                      diving portfolio that can be shared with potential employers or contractors.</li>
+                  </ul>
+
+                  <p class="howItWorks_text2 MicrosoftSansSerif">3. Service Access</p>
+                  <p class="loremIpsum_text1">
+                    The DiverX app provides access to a wide range of services aimed at divers, including:</p>
+                  <ul>
+                    <li class="loremIpsum_text1">The DiverX app provides access to a wide range of services aimed at
+                      divers,
+                      including:</li>
+                    <li class="loremIpsum_text1">Medical Appointments: Schedule dive medical with certified
+                      professionals
+                      directly through the app.</li>
+                    <li class="loremIpsum_text1">Equipment Hire: Book diving equipment and tools needed for specific
+                      jobs or
+                      training.</li>
+                    <li class="loremIpsum_text1">Certifications Renewal: Stay updated with your dive certifications and
+                      receive reminders when they are due for renewal.</li>
+                    <li class="loremIpsum_text1">Flight Booking: For divers needing to travel for work, the app helps
+                      facilitate travel bookings.</li>
+                  </ul>
+
+                  <p class="howItWorks_text2 MicrosoftSansSerif">4. Notifications & Alerts</p>
+                  <p class="loremIpsum_text1">
+                    Stay updated with job opportunities, medical reminders, and industry news through in-app
+                    notifications.
+                    Reminders can also be set for upcoming certifications or deadlines, ensuring you're always prepared.
+                  </p>
+
+                  <p class="howItWorks_text2 MicrosoftSansSerif">5. Premium Features</p>
+                  <p class="loremIpsum_text1">
+                    The app offers a range of premium features available through subscription. Premium users get access
+                    to
+                    advanced job filters, priority listings, exclusive industry insights, and enhanced portfolio
+                    visibility to
+                    employers.</p>
+
+                  <p class="howItWorks_text2 MicrosoftSansSerif">6. Payment Options</p>
+                  <p class="loremIpsum_text1">
+                    For premium services or subscriptions, payments can be securely processed within the app using
+                    third-party
+                    payment processors. Your payment information is encrypted and handled by secure external providers
+                    compliant with the highest data security standards.</p>
+
+                  <p class="howItWorks_text2 MicrosoftSansSerif">7. Community & Support</p>
+                  <p class="loremIpsum_text1">
+                    The DiverX app features a support section for troubleshooting and customer service. Users can also
+                    connect
+                    with a network of other diving professionals, sharing insights and experiences to further their
+                    careers.
+                  </p>
+
+                  <p class="howItWorks_text2 MicrosoftSansSerif">8. Security and Privacy</p>
+                  <p class="loremIpsum_text1">
+                    DiverX takes your data security seriously. All personal data is securely encrypted, and the app
+                    operates
+                    under a strict privacy policy to ensure your information is protected. You have control over the
+                    data you
+                    share and can modify or delete your information at any time.</p>
+                  <p class="loremIpsum_text1">By combining professional resources, industry-specific tools, and career
+                    management options, the DiverX app helps divers streamline their work and expand their opportunities
+                    in
+                    the diving industry.</p>
+                </div>
+              </div>
+
+            </ion-col>
+          </ion-row>
+        </ion-grid>
+
+      </div>
+    </ion-content>
+  </div>
+</ion-content>

@@ -1,0 +1,79 @@
+<ion-content class="ioncontent1">
+  <div class="headeBackground">
+
+
+
+    <div class="mineBackground toppadding">
+      <!-- <div style="padding: 30px 20px; display: flex">
+        <ion-icon class="back_icon" (click)="goBack()" name="chevron-back-outline"></ion-icon>
+        <p class="news_text sfProDisplay">Poll</p>
+      </div> -->
+
+      <ion-grid class="pad_0">
+        <ion-row class="center">
+          <ion-col class="pad_0" size="12" sizeLg="6">
+
+            <div style="padding:0px 20px; display: flex">
+              <ion-grid class="pad_0">
+                <ion-row>
+                  <ion-col size="2" class="pad_0">
+                    <ion-icon class="back_icon" (click)="goBack()" name="chevron-back-outline"></ion-icon>
+                  </ion-col>
+                  <ion-col size="8" class="pad_0 center">
+                    <p class="news_text sfProDisplay">Faq</p>
+                  </ion-col>
+                  <ion-col size="2" class="pad_0">
+                  </ion-col>
+                </ion-row>
+              </ion-grid>
+            </div>
+
+          </ion-col>
+        </ion-row>
+      </ion-grid>
+
+    </div>
+
+
+
+    <ion-content class="ioncontent">
+
+      <div class="background">
+
+        <ion-grid class="pad_0">
+          <ion-row class="center">
+            <ion-col class="pad_0" size="12" sizeLg="6">
+
+              <div style="padding: 20px 10px">
+                <div class="card-1 center">
+                  <div class="card" *ngFor="let item of faqData">
+                    <ion-grid class="pad_0">
+                      <ion-row>
+                        <ion-col size="10" class="pad_0 mineHowItWorks">
+                          <div>
+                            <p class="howItWorks_text MicrosoftSansSerif">{{item?.question}}</p>
+                          </div>
+                        </ion-col>
+                        <ion-col size="2" class="pad_0 mineIcon">
+                          <ion-icon class="upOutline_icon" *ngIf="downIcon===item" name="chevron-up-outline"
+                            (click)="downIcon=''"></ion-icon>
+                          <ion-icon class="upOutline_icon" *ngIf="downIcon !==item" name="chevron-down-outline"
+                            (click)="downIcon=item"></ion-icon>
+                        </ion-col>
+                      </ion-row>
+                      <ion-row *ngIf="downIcon ===item">
+                        <p class="itWorksLike_text MicrosoftSansSerif">{{item?.answer}}</p>
+                      </ion-row>
+                    </ion-grid>
+                  </div>
+                </div>
+              </div>
+
+            </ion-col>
+          </ion-row>
+        </ion-grid>
+
+      </div>
+    </ion-content>
+  </div>
+</ion-content>

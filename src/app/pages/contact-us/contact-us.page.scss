@@ -1,0 +1,97 @@
+
+.ioncontent1 {
+    // overflow: hidden;
+
+    &::part(scroll) {
+        overflow: hidden;
+    }
+}
+
+.headeBackground {
+    background: url('../../../assets/images/background-2.png') no-repeat;
+    width: 100%;
+    background-size: 105% 105%;
+    background-position: center;
+    border-radius: 20px 20px 0px 0px;
+    height: 100%;
+}
+
+.mineBackground {
+    background: url('../../../assets/images/background-1.jpg') no-repeat;
+    width: 100%;
+    background-size: cover;
+    height: 100px;
+    background-position: center;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    // flex-direction: column;
+    align-items: center;
+    flex-direction: row;
+}
+
+.back_icon {
+    color: white;
+    font-size: 30px;
+}
+
+.howItWorks_text {
+    font-weight: 400;
+    font-size: 22px;
+    color: white;
+    margin: 0px;
+}
+
+.ioncontent {
+    // overflow: hidden;
+
+    &::part(background) {
+        background: transparent !important;
+    }
+}
+
+.background {
+    background: url('../../../assets/images/background.png') no-repeat;
+    width: 100%;
+    background-size: 105% 105%;
+    background-position: center;
+    min-height: 100%;
+    padding-bottom: 90px;
+}
+
+.card {
+    background: #FFFFFF58;
+    width: 100%;
+    border-radius: 14px;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.howItWorks_text1 {
+    font-weight: 400;
+    font-size: 22px;
+    color: #047E91;
+    margin: 0px;
+}
+
+.howItWorks_text2 {
+    font-weight: 400;
+    font-size: 18px;
+    color: #047E91;
+    margin: 0px;
+}
+
+.loremIpsum_text {
+    font-weight: 400;
+    font-size: 16px;
+    color: #047E91;
+    margin: 10px 0px;
+}
+
+
+.loremIpsum_text1 {
+    font-weight: 400;
+    font-size: 14px;
+    color: #047E91;
+    margin: 10px 0px;
+}

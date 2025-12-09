@@ -1,0 +1,118 @@
+<!-- <ion-header>
+  <ion-toolbar>
+    <ion-title>notification</ion-title>
+  </ion-toolbar>
+</ion-header> -->
+
+<ion-content class="ioncontent1">
+  <div class="headeBackground">
+    <div class="mineBackground toppadding">
+      <!-- <div style="padding: 30px 20px; display: flex">
+        <ion-icon class="back_icon" (click)="goBack()" name="chevron-back-outline"></ion-icon>
+        <p class="news_text sfProDisplay">Poll</p>
+      </div> -->
+
+      <ion-grid class="pad_0">
+        <ion-row class="center">
+          <ion-col class="pad_0" size="12" sizeLg="6">
+
+            <div style="padding:0px 20px; display: flex">
+              <ion-grid class="pad_0">
+                <ion-row>
+                  <ion-col size="2" class="pad_0">
+                    <ion-icon class="back_icon" (click)="goBack()" name="chevron-back-outline"></ion-icon>
+                  </ion-col>
+                  <ion-col size="8" class="pad_0 center">
+                    <p class="news_text sfProDisplay">Poll</p>
+                  </ion-col>
+                  <ion-col size="2" class="pad_0">
+                  </ion-col>
+                </ion-row>
+              </ion-grid>
+            </div>
+
+          </ion-col>
+        </ion-row>
+      </ion-grid>
+
+    </div>
+
+    <ion-content class="ioncontent">
+      <div class="background">
+
+        <ion-grid class="pad_0">
+          <ion-row class="center">
+            <ion-col class="pad_0" size="12" sizeLg="6">
+
+              <div style="padding: 20px 10px">
+                <!-- <div class="card">
+            <ion-grid class="pad_0">
+              <ion-row>
+                <ion-col size="8" class="pad_0">
+                  <p class="polls_text sfProDisplay">Polls</p>
+                  <p class="service_text MicrosoftSansSerif">Should we add a new service ?</p>
+                  <p class="please_text MicrosoftSansSerif">Please vote for yes & no.</p>
+                  <ion-button class="login_btn sfProDisplay">Vote now</ion-button>
+                </ion-col>
+                <ion-col size="4" class="pad_0 center">
+                  <img class="image" src="../../../assets/images/image.png" />
+                </ion-col>
+              </ion-row>
+            </ion-grid>
+          </div> -->
+
+                <!-- <p class="latestNews_text sfProDisplay">Latest News</p> -->
+
+                <div style="padding:0px 0px 20px 0px;">
+                  <ion-searchbar class="sfProDisplay" (ionInput)="searchPoll($event)"></ion-searchbar>
+                </div>
+
+                <div *ngFor="let item of Poll.slice(0,25);let i=index">
+                  <div class="card-1 center">
+                    <img class="image" src="{{item.img}}" />
+                    <p class="newService_text sfProDisplay">{{item.question}}</p>
+                    <p class="newService_text-1 MicrosoftSansSerif">
+                      {{item.description}}
+                    </p>
+                    <form #submits="ngForm" class="w_100">
+                      <ion-radio-group *ngIf="!showper(item.answered)" [name]="item?._id" [(ngModel)]="item.ans"
+                        (ngModelChange)="formModel.ans=$event" #username="ngModel" class="w_100">
+                        <div *ngFor="let opt of item.options" class="w_100 center">
+                          <div class="radiocov ">
+                            <ion-radio labelPlacement="end" [id]="opt._id" [name]="opt._id" value="{{opt.title}}"
+                              aria-label="Custom checkbox" class="yesradio">{{opt.title}}</ion-radio>
+                          </div>
+                        </div>
+                      </ion-radio-group>
+                    </form>
+                    <div *ngFor="let opt of item.options" class="perDiv">
+                      <div class="voteper" *ngIf="showper(item.answered)">
+                        <div class="persent" [ngStyle]="{'width':persentage(opt,item.answered)+'%'}">
+                          <p style="color: black ">{{persentage(opt,item.answered)}}%</p>
+                        </div>
+                        <div class="persenttxt">
+                          <p style="color: black; text-align: center">
+                            {{opt.title}}
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                    <!-- <div class="votepern" *ngIf="showpersent">
+                <div class="persentn" [ngStyle]="{'width':percentage2+'%'}"><p style="color: black;">{{percentage2}}%</p></div>
+                <div class="persenttxtn"><p style="color: black;text-align: center;padding: 0 5px;">No</p></div>
+              </div> -->
+                    <ion-button class="login_btn sfProDisplay" *ngIf="!showper(item.answered)"
+                      (click)="Submit(item._id)">Submit</ion-button>
+                    <!-- <ion-button class="login_btn sfProDisplay" *ngIf="changbtn2" (click)="Submitnav()">Submit</ion-button> -->
+                  </div>
+                </div>
+              </div>
+
+            </ion-col>
+          </ion-row>
+        </ion-grid>
+
+      </div>
+    </ion-content>
+  </div>
+</ion-content>

@@ -1,0 +1,139 @@
+<div class="mineBackground toppadding">
+
+  <ion-grid class="pad_0">
+    <ion-row class="center">
+      <ion-col class="pad_0" size="12" sizeLg="6">
+
+        <div style="padding:30px 20px 10px 20px; display: flex;">
+          <ion-grid class="pad_0">
+            <ion-row>
+              <ion-col size="2" class="pad_0">
+                <ion-icon class="back_icon" (click)="goBack()" name="chevron-back-outline"></ion-icon>
+              </ion-col>
+              <ion-col size="8" class="pad_0 center flex_col">
+                <p class="news_text sfProDisplay">Offline Earnings</p>
+                <ion-avatar style="position: relative" #card class="profile_img">
+                  <img [src]="user.profile" onerror="this.src='../../../assets/images/profile-default.png'" />
+                </ion-avatar>
+              </ion-col>
+              <ion-col size="2" class="pad_0 mainIconDiv">
+              </ion-col>
+            </ion-row>
+          </ion-grid>
+        </div>
+
+      </ion-col>
+    </ion-row>
+  </ion-grid>
+
+</div>
+
+<ion-content class="ioncontent1">
+  <div class="">
+
+    <ion-grid class="pad_0">
+      <ion-row class="center">
+        <ion-col class="pad_0" size="12" sizeLg="6">
+
+          <div style="padding: 20px 10px">
+            <div class="card">
+              <form #submitsForm="ngForm">
+
+                <div>
+                  <p class="myProfession_text MicrosoftSansSerif">My Profession</p>
+                  <div class="ionSelect">
+                    <div class="w_100 right" style="padding-right: 10px">
+                      <ngx-select-dropdown class="w_100" style="background-color: transparent;"
+                        [config]="professionconfig" name="profession" (change)="selectionChanged($event)"
+                        [(ngModel)]="formModel.profession" [options]="professionData"></ngx-select-dropdown>
+                    </div>
+                    <!-- <p class="validField" *ngIf="submitted && profession?.errors?.['required']">My Profession is required</p> -->
+                  </div>
+                </div>
+
+                <div>
+                  <p class="myProfession_text1 MicrosoftSansSerif">Experience</p>
+                  <div class="mineExperienceDiv">
+                    <div class="">
+                      <p class="years_text MicrosoftSansSerif">Years</p>
+                      <div class="mineExperienceDiv1">
+                        <ion-icon class="add_icon" name="add-outline" (click)="years('plus')"></ion-icon>
+                        <ion-input class="inputBox MicrosoftSansSerif" name="year" required readonly
+                          [(ngModel)]="formModel.experience.year" type="number"></ion-input>
+                        <!-- <p class="validField" *ngIf="submitted && year?.errors?.['required']">Years is required</p> -->
+                        <ion-icon class="add_icon" name="remove-outline" (click)="years('minus')"></ion-icon>
+                      </div>
+                    </div>
+                    <div class="">
+                      <p class="years_text MicrosoftSansSerif">Months</p>
+                      <div class="mineExperienceDiv1">
+                        <ion-icon class="add_icon" name="add-outline" (click)="month('plus')"></ion-icon>
+                        <ion-input class="inputBox MicrosoftSansSerif" name="months" readonly
+                          [(ngModel)]="formModel.experience.months" type="number"></ion-input>
+                        <ion-icon class="add_icon" name="remove-outline" (click)="month('minus')"></ion-icon>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div>
+                  <p class="myProfession_text1 MicrosoftSansSerif">Skills</p>
+                  <div class="ionSelect">
+                    <div class="w_100 right" style="padding-right: 10px">
+                      <ngx-select-dropdown class="w_100" style="background-color: transparent;" [config]="skillsconfig"
+                        [multiple]="true" name="skills" (change)="selectionChanged($event)"
+                        [(ngModel)]="formModel.skills" [options]="skillsData"></ngx-select-dropdown>
+                    </div>
+                  </div>
+                </div>
+                <div class="skilldiv" *ngIf="formModel?.skills.length>0">
+                  <p *ngFor="let skil of formModel.skills" class="skills">{{skil?.name}}</p>
+                </div>
+
+                <div>
+                  <p class="myProfession_text1 MicrosoftSansSerif">Upload CV (.pdf, .doc, .docx)</p>
+                  <div class="uploadFile">
+                    <!-- <ion-input class="upload_fileInput " style="border: none !important;display: none;" [value]="formModel.cv"
+                readonly type="text" required></ion-input> -->
+                    <p style="color: black;width: 100%;font-size: 14px;">
+                      {{(formModel?.cv?.split('/')[formModel?.cv?.split('/').length-1])?.split('-')[1]}}</p>
+                    <ion-button class="upload_btn sfProDisplay" (click)="ff.click();fileType='cv'">Upload</ion-button>
+                  </div>
+                  <input class="input_file MicrosoftSansSerif" hidden #ff (change)="handleImageChange($event,'cv')"
+                    type="file" name="cv" accept=".pdf, .doc, .docx" required />
+                </div>
+
+                <div>
+                  <p class="myProfession_text1 MicrosoftSansSerif">Upload Learning Modules (.pdf)</p>
+                  <div class="uploadFile">
+                    <!-- <ion-input class="upload_fileInput" style="border: none !important;" [value]="formModel.learning_modules"
+                readonly type="text"></ion-input> -->
+                    <p style="color: black;width: 100%;font-size: 14px;">
+                      {{(formModel?.learning_modules?.split('/')[formModel?.learning_modules?.split('/').length-1])?.split('-')[1]}}
+                    </p>
+                    <ion-button class="upload_btn sfProDisplay"
+                      (click)="ff.click();fileType='learning_modules'">Upload</ion-button>
+                    <!-- <input class="input_file MicrosoftSansSerif" hidden #f type=" file" name="learning_modules"
+                (change)="handleImageChange($event,'learning_modules')" accept=".pdf" required /> -->
+                  </div>
+
+                </div>
+
+                <ion-button class="login_btn sfProDisplay" (click)="submit(submitsForm)"
+                  *ngIf="!formModel?._id">Submit</ion-button>
+
+                <ion-button class="login_btn sfProDisplay" (click)="update(submitsForm)"
+                  *ngIf="formModel?._id">Update</ion-button>
+
+                <ion-button class="login_btn sfProDisplay" (click)="whatsapp()">WhatsApp</ion-button>
+
+              </form>
+            </div>
+          </div>
+
+        </ion-col>
+      </ion-row>
+    </ion-grid>
+
+  </div>
+</ion-content>

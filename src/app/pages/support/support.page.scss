@@ -1,0 +1,177 @@
+.ioncontent1 {
+    // overflow: hidden;
+
+    &::part(scroll) {
+        overflow: hidden;
+    }
+}
+
+.headeBackground {
+    background: url('../../../assets/images/background-2.png') no-repeat;
+    width: 100%;
+    background-size: 105% 105%;
+    background-position: center;
+    border-radius: 20px 20px 0px 0px;
+    height: 100%;
+}
+
+.mineBackground {
+    background: url('../../../assets/images/background-1.jpg') no-repeat;
+    width: 100%;
+    background-size: cover;
+    height: 100px;
+    background-position: center;
+    position: relative;
+}
+
+.back_icon {
+    color: white;
+    font-size: 30px;
+}
+
+.news_text {
+    text-align: center;
+    font-size: 21px;
+    font-weight: 700;
+    color: white;
+    margin: 0px;
+    // padding-left: 110px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+
+.ioncontent {
+    // overflow: hidden;
+
+    &::part(background) {
+        background: transparent !important;
+    }
+}
+
+.background {
+    background: url('../../../assets/images/background.png') no-repeat;
+    width: 100%;
+    background-size: 105% 105%;
+    background-position: center;
+    min-height: 100%;
+    padding-bottom: 90px;
+}
+
+.card-1 {
+    background: #FFFFFF58;
+    width: 100%;
+    border-radius: 14px;
+    padding: 15px 0px 15px 0px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.areYouThere_div {
+    background: linear-gradient(180deg, #037D90 0%, #2DA2B0 100%);
+    max-width: 70%;
+    width: max-content;
+    padding: 10px;
+    border-radius: 10px 10px 10px 0px;
+    display: flex;
+    flex-direction: column;
+}
+
+.areYouThere_div1 {
+    background: linear-gradient(180deg, #037D90 0%, #2DA2B0 100%);
+    max-width: 70%;
+    width: max-content;
+    padding: 10px;
+    border-radius: 10px 10px 0px 10px;
+}
+
+.areYouThere_text {
+    color: white;
+    font-size: 16px;
+    font-weight: 400;
+    margin: 0px;
+}
+
+.email {
+    border: 1px solid white;
+    border-radius: 12px;
+    color: black;
+    font-size: 16px;
+    font-weight: 400;
+    --border-color: #017A8E;
+    padding: 0px 10px !important;
+    width: 80%;
+    background: white;
+}
+
+.mineBackground1 {
+    background: url('../../../assets/images/background-1.jpg') no-repeat;
+    // width: 100% !important;
+    background-size: cover;
+    // background-position: center;
+
+    // height: 100px;
+    // position: relative;
+}
+
+.send_div {
+    height: 45px;
+    width: 45px;
+    --border-radius: 100%;
+    --background: #F09021;
+
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    z-index: 9999;
+    margin: 0px;
+}
+
+.send_icon {
+    color: white;
+}
+
+.messageTime {
+    color: white;
+    font-size: 12px;
+    font-weight: 400;
+    margin: 0px;
+    padding-top: 10px;
+}
+
+.message_div {
+    padding-top: 10px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    flex-direction: column;
+}
+
+.message_div1 {
+    padding-top: 10px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-direction: column;
+}
+
+.yes_btn {
+    width: 45px;
+    min-height: 25px;
+    --background: green;
+    font-size: 10px;
+    font-weight: 400;
+    color: white;
+    margin: 0px 5px 0px 0px;
+}
+
+.no_btn {
+    width: 45px;
+    min-height: 25px;
+    --background: red;
+    font-size: 10px;
+    font-weight: 400;
+    color: white;
+    margin: 0px 0px 0px 5px;
+}

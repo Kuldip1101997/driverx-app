@@ -1,0 +1,107 @@
+<!-- <ion-content class="ioncontent1">
+  <div class="headeBackground">
+    <div class="mineBackground">
+
+      <div class="mineProfileDiv">
+        <div class="center">
+          <ion-icon class="back_icon" name="chevron-back-outline" (click)="goBack()"></ion-icon>
+          <p class="diverX_text sonsieOne">DiverX</p>
+        </div>
+        <ion-avatar (click)="editProfilePage()" #card class="user">
+          <img [src]="user.profile" onerror="this.src='../../../assets/images/user.png'" />
+        </ion-avatar>
+      </div>
+
+      <div class="searchbarDiv">
+        <ion-searchbar class="solway" (ionInput)="searchEventFired($event)"
+          placeholder="Search for services...."></ion-searchbar>
+      </div>
+    </div>
+
+    <ion-content class="ioncontent">
+      <div class="background">
+        <div style="padding: 20px">
+          <div class="card-1 center">
+            <p class="newService_text sfProDisplay">{{this.userData.title}}</p>
+            <p class="newService_text-1 MicrosoftSansSerif">
+              Service you want to have ?
+            </p>
+            <ion-radio-group value="custom-checked" name="'services">
+              <div class="radiocov" *ngFor="let item of filterData;let i = index" (click)="continue(i)">
+                <ion-radio [value]="i" aria-label="Custom checkbox" labelPlacement="end">
+                  <p class="radiotxt">
+                    {{item.subtitle}}
+                  </p>
+                </ion-radio>
+              </div>
+            </ion-radio-group>
+            <ion-button class="login_btn sfProDisplay">Continue to Admin WhatsApp</ion-button>
+
+          </div>
+        </div>
+      </div>
+    </ion-content>
+  </div>
+</ion-content> -->
+
+<!-- --------------------------------->
+
+<div class="mineBackground toppadding">
+
+  <ion-grid class="pad_0">
+    <ion-row class="center">
+      <ion-col class="pad_0" size="12" sizeLg="6">
+
+        <div class="mineProfileDiv">
+          <div class="center">
+            <ion-icon class="back_icon" name="chevron-back-outline" (click)="goBack()"></ion-icon>
+            <p class="diverX_text sonsieOne">DiverX</p>
+          </div>
+          <ion-avatar (click)="editProfilePage()" #card class="user">
+            <img [src]="user.profile" onerror="this.src='../../../assets/images/profile-default.png'" />
+          </ion-avatar>
+        </div>
+        <div class="searchbarDiv">
+          <ion-searchbar class="solway" (ionInput)="searchEventFired($event)"
+            placeholder="Search for services...."></ion-searchbar>
+        </div>
+
+      </ion-col>
+    </ion-row>
+  </ion-grid>
+
+</div>
+
+<ion-content class="ioncontent1">
+
+  <ion-grid class="pad_0">
+    <ion-row class="center">
+      <ion-col class="pad_0" size="12" sizeLg="6">
+
+        <div class="background">
+          <div style="padding: 10px">
+            <div class="card-1 center">
+              <p class="newService_text sfProDisplay">{{this.userData.title}}</p>
+              <p class="newService_text-1 MicrosoftSansSerif">
+                Service you want to have ?
+              </p>
+              <ion-radio-group style="width: 90%;" value="custom-checked" name="'services">
+                <div class="radiocov" *ngFor="let item of filterData;let i = index" (click)="continue(i)">
+                  <ion-radio style="width: 100%;" [value]="i" aria-label="Custom checkbox" labelPlacement="end">
+                    <p class="radiotxt">
+                      {{item.subtitle}}
+                    </p>
+                  </ion-radio>
+                </div>
+              </ion-radio-group>
+              <ion-button class="login_btn sfProDisplay" (click)="whatsapp()">Continue to Admin WhatsApp</ion-button>
+
+            </div>
+          </div>
+        </div>
+
+      </ion-col>
+    </ion-row>
+  </ion-grid>
+
+</ion-content>

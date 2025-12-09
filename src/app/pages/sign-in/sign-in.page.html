@@ -1,0 +1,88 @@
+<!-- <ion-header>
+  <ion-toolbar>
+    <div class="headeBackground">
+      <div class="center">
+        <p class="diverX_text sonsieOne">DiverX</p>
+      </div>
+    </div>
+  </ion-toolbar>
+</ion-header> -->
+
+<ion-content>
+  <!-- <div class="headeBackground">
+    <div class="center">
+      <p class="diverX_text sonsieOne">DiverX</p>
+    </div>
+  </div> -->
+
+  <div class="mineBackground toppadding">
+
+    <ion-grid class="pad_0">
+      <ion-row class="center">
+        <ion-col class="pad_0" size="12" sizeLg="6">
+
+          <div class="start">
+            <p class="diverX_text sonsieOne">DiverX</p>
+          </div>
+
+        </ion-col>
+      </ion-row>
+    </ion-grid>
+
+    <div class="headeBackground">
+
+      <ion-grid class="pad_0">
+        <ion-row class="center">
+          <ion-col class="pad_0" size="12" sizeLg="6">
+
+            <div style="padding: 10px">
+              <div class="center">
+                <img class="logo" src="../../../assets/images/Logo.png" />
+              </div>
+              <div class="card">
+                <p class="mineText sfProDisplay">Let’s Sign In</p>
+                <p class="welcome_text sfProDisplay">
+                  Welcome back, you’ve been missed!
+                </p>
+                <form #submits="ngForm">
+                  <ion-input class="email sfProDisplay" type="text" label="Email address" label-placement="floating"
+                    fill="outline" placeholder="Enter Email Address"
+                    pattern="[A-Za-z0-9._%+-]{3,}@[a-zA-Z]{3,}([.]{1}[a-zA-Z]{2,}|[.]{1}[a-zA-Z]{2,}[.]{1}[a-zA-Z]{2,})"
+                    name="email" [(ngModel)]="formModel.email" #email="ngModel" required maxlength="30"></ion-input>
+                  <!-- pattern="^[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,4}$" -->
+
+                  <p class="validField" *ngIf="submitted&&email?.errors?.['required']">Email is required</p>
+                  <p class="validField" *ngIf="submitted && email?.errors?.['pattern']">Invalid your email</p>
+
+                  <div style="position: relative">
+                    <ion-input class="password sfProDisplay" [type]="passwordTypeInput" label="Password"
+                      label-placement="floating" fill="outline" placeholder="Enter Password" name="password"
+                      [(ngModel)]="formModel.password" #password="ngModel" required maxlength="10"></ion-input>
+                    <p class="validField" *ngIf="submitted&&password?.errors?.['required']">Password is
+                      required</p>
+                    <button item-end class="btn_eye_icon" (click)="togglePasswordMode()">
+                      <ion-icon [name]="iconpassword" class="eye-offOutline_icon"></ion-icon>
+                    </button>
+                  </div>
+
+                  <div class="right">
+                    <p class="forgotPassword sfProDisplay" (click)="forgotPasswordPage()">
+                      Forgot password?
+                    </p>
+                  </div>
+                  <ion-button class="login_btn sfProDisplay" (click)="homePage(submits)">Login</ion-button>
+                </form>
+                <p class="signup_text sfProDisplay">
+                  Didn’t have an account?
+                  <span style="font-weight: 700" (click)="signUpPage()">Signup</span>
+                </p>
+              </div>
+            </div>
+
+          </ion-col>
+        </ion-row>
+      </ion-grid>
+
+    </div>
+  </div>
+</ion-content>

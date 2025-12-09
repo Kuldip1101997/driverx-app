@@ -1,0 +1,36 @@
+<ion-tabs (ionTabsWillChange)="selected($event)">
+
+  <ion-tab-bar slot="bottom">
+    <ion-tab-button tab="home">
+      <div class="tabsSelected center" *ngIf="currentTabs==='home'">
+        <ion-icon class="icon" aria-hidden="true" src="../../assets/tabsIcon/tabs-icon-1selected.svg"></ion-icon>
+      </div>
+      <ion-icon class="icon" *ngIf="currentTabs!=='home'" aria-hidden="true"
+        src="../../assets/tabsIcon/tabs-icon-1.svg"></ion-icon>
+    </ion-tab-button>
+
+    <ion-tab-button tab="notification">
+      <div class="tabsSelected center" *ngIf="currentTabs==='notification'">
+        <!-- <ion-icon class="icon" aria-hidden="true" src="../../assets/tabsIcon/tabs-icon-2selected.svg"></ion-icon> -->
+        <ion-icon style="color:#124163;" class="icon" name="newspaper-outline"></ion-icon>
+      </div>
+      <!-- <ion-icon class="icon" *ngIf="currentTabs!=='notification'" aria-hidden="true"
+        src="../../assets/tabsIcon/tabs-icon-2.svg"></ion-icon> -->
+      <ion-icon *ngIf="currentTabs!=='notification'" style="color:#057E92;" class="icon"
+        name="newspaper-outline"></ion-icon>
+    </ion-tab-button>
+
+    <ion-tab-button (click)="onAccount()">
+      <div class="tabsSelected center" *ngIf="currentTabs==='account'">
+        <ion-icon class="icon" aria-hidden="true" src="../../assets/tabsIcon/tabs-icon-3selected.svg"></ion-icon>
+      </div>
+      <ion-icon class="icon" *ngIf="currentTabs!=='account'" aria-hidden="true"
+        src="../../assets/tabsIcon/tabs-icon-3.svg"></ion-icon>
+    </ion-tab-button>
+  </ion-tab-bar>
+
+</ion-tabs>
+
+<ion-alert [isOpen]=isAccess class="custom-alert"
+header="You need to log in to this page access."
+(didDismiss)="isAccess=false" [buttons]="alertButtonss" mode="ios"></ion-alert>

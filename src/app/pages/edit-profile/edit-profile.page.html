@@ -1,0 +1,209 @@
+<!-- <ion-content class="ioncontent1">
+  <div class="headeBackground">
+    <div class="mineBackground">
+      <div style="padding: 30px 20px 0px 20px; display: flex">
+        <ion-grid class="pad_0">
+          <ion-row>
+            <ion-col size="4" class="pad_0">
+              <ion-icon class="back_icon" (click)="goBack()" name="chevron-back-outline"></ion-icon>
+            </ion-col>
+            <ion-col size="4" class="pad_0">
+              <div style="position: relative">
+                <img class="profile_img" [src]="imageData.image"
+                  onerror="this.src='../../../assets/images/image-1.png'" />
+                <img *ngIf="isEdit" class="edit_btn" src="../../../assets/images/editBtn.png" (click)="takePicture()" />
+              </div>
+            </ion-col>
+            <ion-col size="4" class="pad_0 mainIconDiv">
+              <div *ngIf="!isEdit">
+                <ion-icon class="back_icon" (click)="isEdit= true" name="create-outline"></ion-icon>
+              </div>
+            </ion-col>
+          </ion-row>
+        </ion-grid>
+      </div>
+    </div>
+
+    <ion-content class="ioncontent">
+      <div class="background">
+        <div style="padding: 20px 10px">
+          <div class="card">
+            <form #submits="ngForm">
+              <ion-input [readonly]="!isEdit" class="fullName MicrosoftSansSerif" type="text" label="Full Name"
+                label-placement="floating" fill="outline" placeholder="Enter Full Name" name="fullname"
+                [(ngModel)]="formModel.fullname" #username="ngModel" required></ion-input>
+
+              <ion-input [readonly]="!isEdit" class="email MicrosoftSansSerif" type="text" label="Email address"
+                label-placement="floating" fill="outline" placeholder="Enter Email Address" name="email"
+                [(ngModel)]="formModel.email" #username="ngModel" required></ion-input>
+
+              <ion-input *ngIf="!isEdit" [readonly]="!isEdit" class="email MicrosoftSansSerif" type="text"
+                label="Contry Code" label-placement="floating" fill="outline" placeholder="Contry Code" name="contry"
+                [(ngModel)]="formModel.contry" #username="ngModel" required></ion-input>
+
+              <div class="ionSelect" *ngIf="isEdit">
+                <div class="w_100 right" style="padding-right: 10px">
+                  <ion-select class="ionSelectOption w_100" name="contry" [(ngModel)]="formModel.contry"
+                    label="Contry Code" required>
+                    <ion-select-option [value]="item.dial_code" *ngFor="let item of allContryCode">
+                      {{item.dial_code}}{{' '}}{{item.name}}
+                    </ion-select-option>
+                  </ion-select>
+                </div>
+              </div>
+
+              <ion-input [readonly]="!isEdit" class="contactNumber MicrosoftSansSerif" type="Number"
+                label="Contact Number" label-placement="floating" fill="outline" placeholder="Enter Contact Number"
+                name="number" [(ngModel)]="formModel.number" #username="ngModel" required></ion-input>
+
+              <ion-input [readonly]="!isEdit" class="contactNumber MicrosoftSansSerif" type="text" label="Nationality"
+                label-placement="floating" fill="outline" placeholder="Enter Nationality" name="nationality"
+                [(ngModel)]="formModel.nationality" #username="ngModel"></ion-input>
+
+              <ion-input *ngIf="verified" class="contactNumber MicrosoftSansSerif" type="Number" label="Otp"
+                label-placement="floating" fill="outline" placeholder="Enter Otp" name="otp" [(ngModel)]="formModel.otp"
+                #username="ngModel" required></ion-input>
+
+              <ion-button class="login_btn sfProDisplay" (click)="update(submits)"
+                *ngIf="!verified && isEdit">Update</ion-button>
+
+              <ion-button class="login_btn sfProDisplay" (click)="Verify(submits)" *ngIf="verified">Verify</ion-button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </ion-content>
+  </div>
+</ion-content> -->
+
+<!---------------------------->
+
+<div class="mineBackground toppadding">
+
+  <ion-grid class="pad_0">
+    <ion-row class="center">
+      <ion-col class="pad_0" size="12" sizeLg="6">
+
+        <div style="padding:30px 20px 0px 20px; display: flex;">
+          <ion-grid class="pad_0">
+            <ion-row>
+              <ion-col size="4" class="pad_0">
+                <ion-icon class="back_icon" (click)="goBack()" name="chevron-back-outline"></ion-icon>
+              </ion-col>
+              <ion-col size="4" class="pad_0 center flex_col">
+                <p *ngIf="!isEdit" class="news_text sfProDisplay">Profile</p>
+                <ion-avatar style="position: relative" #card class="profile_img">
+                  <img *ngIf="imageData?.image" [src]="imageData.image"
+                    onerror="this.src='../../../assets/images/profile-default.png'" />
+                  <img *ngIf="isEdit" class="edit_btn" src="../../../assets/images/editBtn.png"
+                    (click)="takePicture()" />
+                </ion-avatar>
+              </ion-col>
+              <ion-col size="4" class="pad_0 mainIconDiv">
+                <div *ngIf="!isEdit">
+                  <ion-icon class="back_icon" (click)="isEdit= true" name="create-outline"></ion-icon>
+                </div>
+              </ion-col>
+            </ion-row>
+          </ion-grid>
+        </div>
+
+      </ion-col>
+    </ion-row>
+  </ion-grid>
+
+</div>
+
+<ion-content class="ioncontent1">
+
+  <ion-grid class="pad_0">
+    <ion-row class="center">
+      <ion-col class="pad_0" size="12" sizeLg="6">
+
+        <div class="">
+          <div style="padding: 20px 10px">
+            <div class="card">
+              <form #submits="ngForm">
+                <ion-input [readonly]="!isEdit || verified" class="fullName MicrosoftSansSerif" type="text"
+                  label="Full Name" label-placement="floating" fill="outline" placeholder="Enter Full Name"
+                  name="fullname" [(ngModel)]="formModel.fullname" #username="ngModel" required></ion-input>
+
+                <ion-input [readonly]="!isEdit || verified" class="email MicrosoftSansSerif" type="text"
+                  label="Email address" label-placement="floating" fill="outline" placeholder="Enter Email Address"
+                  name="email" [(ngModel)]="formModel.email" #username="ngModel" required></ion-input>
+
+                <ion-input *ngIf="(!isEdit && formModel.contry) || verified" [readonly]="!isEdit || verified"
+                  class="email MicrosoftSansSerif" type="text" label="Contry Code" label-placement="floating"
+                  fill="outline" placeholder="Contry Code" name="contry" [(ngModel)]="formModel.contry.dialWithContry"
+                  #username="ngModel" required></ion-input>
+
+                <div class="ionSelect" *ngIf="isEdit && !verified">
+                  <div class="w_100 right" style="padding-right: 10px">
+                    <ngx-select-dropdown class="w_100" style="background-color: transparent;" [config]="config"
+                      name="contry" (change)="selectionChanged($event)" [(ngModel)]="formModel.contry"
+                      [options]="allContryCode"></ngx-select-dropdown>
+
+                    <!-- <ion-select class="ionSelectOption w_100" name="contry" [(ngModel)]="formModel.contry" label="Contry Code"
+                required>
+                <ion-select-option [value]="item.dial_code" *ngFor="let item of allContryCode">
+                  {{item.dial_code}}{{' '}}{{item.name}}
+                </ion-select-option>
+              </ion-select> -->
+                  </div>
+                </div>
+
+                <ion-input [readonly]="!isEdit || verified" class="contactNumber MicrosoftSansSerif" type="Number"
+                  label="Contact Number" label-placement="floating" fill="outline" placeholder="Enter Contact Number"
+                  name="number" [(ngModel)]="formModel.number" #username="ngModel" required></ion-input>
+
+                <ion-input [readonly]="!isEdit || verified" class="contactNumber MicrosoftSansSerif" type="text"
+                  label="Nationality" label-placement="floating" fill="outline" placeholder="Enter Nationality"
+                  name="nationality" [(ngModel)]="formModel.nationality" #username="ngModel"></ion-input>
+
+                <ion-input *ngIf="verified" class="contactNumber MicrosoftSansSerif" type="Number" label="OTP"
+                  label-placement="floating" fill="outline" placeholder="Enter Otp" name="otp"
+                  [(ngModel)]="formModel.otp" #otp="ngModel" required="verified"></ion-input>
+                <p class="validField" *ngIf="submitted && !formModel?.otp">OTP is required</p>
+
+                <ion-button class="login_btn sfProDisplay" (click)="update(submits)"
+                  *ngIf="!verified && isEdit">Update</ion-button>
+
+                <ion-button class="login_btn sfProDisplay" (click)="Verify(submits)"
+                  *ngIf="verified">Verify</ion-button>
+              </form>
+              <div *ngIf="fullProfileData?.cv || fullProfileData?.learning_modules">
+                <p style="color: black;font-size: 18px;">
+                  Documents</p>
+                <div *ngIf="fullProfileData?.cv">
+                  <p style="color: black;font-size: 16px;">
+                    CV</p>
+                  <div class="center  flex_col">
+                    <ion-icon name="document" style="font-size: 80px;color: black;"
+                      (click)="openPdf(fullProfileData?.cv)"></ion-icon>
+                    <p style="color: black;font-size: 14px;" (click)="openPdf(fullProfileData?.cv)">
+                      {{(fullProfileData?.cv?.split('/')[fullProfileData?.cv?.split('/').length-1])?.split('-')[1]}}</p>
+                  </div>
+                </div>
+
+                <div *ngIf="fullProfileData?.learning_modules">
+                  <p style="color: black;font-size: 16px;">
+                    Learning Modules</p>
+                  <div class="center  flex_col">
+                    <ion-icon name="document" (click)="openPdf(fullProfileData?.learning_modules)"
+                      style="font-size: 80px;color: black;"></ion-icon>
+                    <p style="color: black;font-size: 14px;" (click)="openPdf(fullProfileData?.learning_modules)">
+                      {{(fullProfileData?.learning_modules?.split('/')[fullProfileData?.learning_modules?.split('/').length-1])?.split('-')[1]}}
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+      </ion-col>
+    </ion-row>
+  </ion-grid>
+
+</ion-content>

@@ -1,0 +1,206 @@
+.header-md {
+    -webkit-box-shadow: none !important;
+    box-shadow: none !important;
+}
+
+// .headeBackground {
+//     background: url('../../../assets/images/background.png') no-repeat;
+//     width: 100%;
+//     background-size: 105% 105%;
+//     background-position: center;
+//     border-radius: 20px 20px 0px 0px;
+// }
+
+.headeBackground {
+    background: url('../../../assets/images/background.png') no-repeat;
+    width: 100%;
+    background-size: 110% 105%;
+    background-position: center;
+    border-radius: 20px 20px 0px 0px;
+    margin-top: 60px;
+    // position: absolute;
+    top: 196px;
+    height: 100%;
+    // height: -webkit-fill-available;
+}
+
+.diverX_text {
+    font-size: 24px;
+    font-weight: 400;
+    color: white;
+    margin: 0px;
+    padding: 30px 0px 40px 0px;
+}
+
+// .mineBackground {
+//     background: url('../../../assets/images/background-1.jpg') no-repeat;
+//     width: 100%;
+//     background-size: cover;
+//     height: 100%;
+//     background-position: center;
+//     display: flex;
+//     justify-content: flex-end;
+//     flex-direction: column;
+// }
+
+.mineBackground {
+    background: url('../../../assets/images/background-1.jpg') no-repeat;
+    width: 100%;
+    background-size: cover;
+    // height: 300px;
+    height: 100%;
+    background-position: center;
+    // position: relative;
+    overflow: hidden;
+}
+
+.logo {
+    // height: 145px;
+    width: 145px;
+    // position: absolute;
+    margin-top: -85px;
+
+}
+
+.center {}
+
+.card {
+    background: #FFFFFF58;
+    width: 100%;
+    // height: 420px;
+    border-radius: 9px;
+    padding: 15px;
+    margin-top: 10px;
+    // margin-bottom: 55px;
+}
+
+.mineText {
+    font-size: 24px;
+    font-weight: 700;
+    color: #017A8E;
+    margin: 10px 0px;
+}
+
+.welcome_text {
+    font-size: 14px;
+    font-weight: 700;
+    color: #017A8E;
+    margin: 0px 0px 10px 0px;
+}
+
+.email {
+    // border: 1px solid #017A8E;
+    --border-radius: 12px;
+    color: #797979;
+    font-size: 16px;
+    font-weight: 400;
+    --border-color: #017A8E
+}
+
+.ios ion-input {
+    border: 1px solid #017A8E !important;
+    border-radius: 10px !important;
+    padding: 0px 10px !important;
+}
+
+// .native-wrapper.sc-ion-input-ios {
+//     --border-color: #017A8E !important;
+//     --border-width: 1px !important;
+//     --border-style: solid !important;
+// }
+
+.password {
+    // border: 1px solid #017A8E;
+    --border-radius: 12px;
+    color: #797979;
+    font-size: 16px;
+    font-weight: 400;
+    margin-top: 20px;
+    --border-color: #017A8E;
+}
+
+.eye-offOutline_icon {
+    width: 26px;
+    height: 26px;
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    color: #797979;
+    // color: #017A8E;
+    z-index: 99;
+
+}
+
+// .btn_eye_icon{
+//     width: 26px;
+//     height: 26px;
+//     position: absolute;
+//     top: 15px;
+//     right: 15px;
+
+// }
+
+.login_btn {
+    --background: linear-gradient(180deg, #017A8E 0%, #0D9AB1 100%);
+    width: 100%;
+    height: 55px;
+    border-radius: 12px;
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+    text-align: center;
+    margin-top: 20px;
+    text-transform: capitalize;
+}
+
+.signup_text {
+    font-size: 14px;
+    font-weight: 400;
+    text-align: center;
+    color: #047E92;
+    margin: 10px 0px;
+}
+
+.input-fill-outline.has-focus.sc-ion-input-md-h {
+    border-width: 0px !important;
+    --border-radius: 12px;
+    --border-color: #017A8E !important;
+}
+
+// .input-fill-outline.has-focus.sc-ion-input-ios-h {
+//     // border-width: 0px !important;
+//     --border-radius: 12px;
+//     --border-color: #017A8E !important;
+// }
+
+// .sc-ion-input-ios-h {
+//     --border-width: 0.55px;
+//     --border-color: #017A8E !important;
+//     font-size: inherit;
+// }
+
+.forgotPassword {
+    color: #017A8E;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 10px 0px 0px 0px;
+}
+
+// .hidecov{
+//     width: 30px;
+//     background-color: #017A8E;
+//     height: 20px;
+// }
+
+// .has-focus.input-fill-outline.ion-valid.sc-ion-input-md-h,
+// .input-fill-outline.ion-touched.ion-invalid.sc-ion-input-md-h {
+//     --border-color: #017A8E !important;
+// }
+
+// .ion-touched.ion-invalid.sc-ion-input-md-h {
+//     --highlight-color: #017A8E !important;
+// }
+
+// .ion-valid.sc-ion-input-md-h {
+//     --highlight-color: #017A8E !important;
+// }

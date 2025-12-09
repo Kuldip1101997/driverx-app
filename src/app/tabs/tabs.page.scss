@@ -1,0 +1,16 @@
+ion-tab-bar {
+    --background: white;
+    // border-radius: 20px 20px 0px 0px;
+    padding: 0px;
+}
+
+.tabsSelected {
+    background: #F29324;
+    height: 35px;
+    width: 35px;
+    border-radius: 100%;
+}
+
+.icon {
+    font-size: 20px;
+}

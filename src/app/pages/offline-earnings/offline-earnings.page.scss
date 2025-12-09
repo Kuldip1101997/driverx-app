@@ -1,0 +1,241 @@
+.mineBackground {
+    background: url('../../../assets/images/background-1.jpg') no-repeat;
+    width: 100%;
+    background-size: cover;
+    // height: 210px;
+    background-position: center;
+    position: relative;
+}
+
+.back_icon {
+    color: white;
+    font-size: 30px;
+}
+
+.profile_img {
+    height: 102px;
+    width: 102px;
+    border-radius: 100%;
+}
+
+.edit_btn {
+    position: absolute;
+    bottom: 3px;
+    right: 0px;
+    height: 35px;
+    width: 35px;
+}
+
+.mainIconDiv {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+}
+
+.ioncontent1 {
+    // overflow: hidden;
+    background: url('../../../assets/images/background.png') no-repeat;
+    --offset-top: 0px !important;
+    --offset-bottom: 0px !important;
+    --keyboard-offset: 0px !important;
+
+    &::part(background) {
+        --background: url('../../../assets/images/background.png') no-repeat;
+        background-size: 110% 115%;
+        background-position: center;
+        // overflow: hidden;
+    }
+}
+
+.card {
+    background: #FFFFFF58;
+    width: 100%;
+    border-radius: 14px;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.fullName {
+    --border-radius: 12px;
+    color: #797979;
+    font-size: 16px;
+    font-weight: 400;
+    --border-color: #017A8E;
+}
+
+.email {
+    --border-radius: 12px;
+    color: #797979;
+    font-size: 16px;
+    font-weight: 400;
+    margin-top: 20px;
+    --border-color: #017A8E;
+}
+
+.ionSelect {
+    background: none;
+    padding-left: 10px;
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #017A8E;
+    border-radius: 12px;
+    height: 56px;
+}
+
+.ionSelectOption {
+    font-size: 18px;
+    color: #9f9797;
+    font-weight: 400;
+}
+
+.contactNumber {
+    --border-radius: 12px;
+    color: #797979;
+    font-size: 16px;
+    font-weight: 400;
+    margin-top: 20px;
+    --border-color: #017A8E;
+}
+
+.login_btn {
+    --background: linear-gradient(180deg, #017A8E 0%, #0D9AB1 100%);
+    width: 100%;
+    height: 55px;
+    border-radius: 12px;
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+    text-align: center;
+    margin-top: 20px;
+    text-transform: capitalize;
+}
+
+.news_text {
+    text-align: center;
+    font-size: 21px;
+    font-weight: 700;
+    color: white;
+    margin: 0px 0px 15px 0px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+
+.ios ion-input {
+    border: 1px solid #017A8E !important;
+    border-radius: 10px !important;
+    padding: 0px 10px !important;
+}
+
+.mineExperienceDiv {
+    // height: 56px;
+    border: 1px solid #017A8E;
+    border-radius: 12px;
+    margin-top: 10px;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.mineExperienceDiv1 {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.add_icon {
+    font-size: 20px;
+    color: #017A8E;
+}
+
+.inputBox {
+    min-height: 30px !important;
+    width: 30px;
+    border: 1px solid #017A8E;
+    margin: 0px 10px;
+    text-align: center;
+    color: black;
+}
+
+.years_text {
+    font-size: 16px;
+    font-weight: 400;
+    color: #017A8E;
+    margin: 0px 0px 10px 0px;
+    text-align: center;
+}
+
+.input_file {
+    border-radius: 12px;
+    margin-top: 10px;
+    border: 1px solid #017A8E;
+    // min-height: 56px !important;
+    // padding: 18px 10px !important;
+    padding: 17px 0px 17px 5px !important;
+}
+
+.myProfession_text {
+    font-size: 16px;
+    font-weight: 700;
+    color: #017A8E;
+    margin: 0px;
+}
+
+.myProfession_text1 {
+    font-size: 16px;
+    font-weight: 700;
+    color: #017A8E;
+    margin: 20px 0px 0px 0px;
+}
+
+.uploadFile {
+    border-radius: 12px;
+    margin-top: 10px;
+    border: 1px solid #017A8E;
+    min-height: 56px !important;
+    // padding: 18px 10px !important;
+    padding: 0px 0px 0px 5px !important;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.upload_fileInput {
+    // border-radius: 12px;
+    // margin-top: 10px;
+    border: none !important;
+    min-height: 56px !important;
+    color: black;
+    background: transparent; // padding: 18px 10px !important;
+    // padding: 17px 0px 17px 5px !important;
+}
+
+.upload_btn {
+    --background: linear-gradient(180deg, #017A8E 0%, #0D9AB1 100%);
+    width: 75px;
+    height: 40px;
+    border-radius: 12px;
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+    text-align: center;
+    // margin-top: 20px;
+    text-transform: capitalize;
+}
+
+.skills {
+    background: grey;
+    width: max-content;
+    padding: 7px 10px;
+    border-radius: 20px;
+    margin: 5px 5px 0px 0px;
+    font-size: 12px;
+}
+
+.skilldiv {
+    display: flex;
+    flex-wrap: wrap;
+}
